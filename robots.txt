@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://carloseduardoads.com.br/sitemap.xml
+Sitemap: https://www.carloseduardoads.com.br/sitemap.xml

@@ -1,209 +1,1213 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carlos Eduardo | Marketing Digital</title>
-  <meta name="description" content="Carlos Eduardo, especialista em tráfego pago, landing pages, social media, Google Meu Negócio e CRM Kommo. Rio de Janeiro, RJ.">
-  <link rel="canonical" href="https://carloseduardoads.com.br/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://carloseduardoads.com.br/">
-  <meta property="og:title" content="Carlos Eduardo | Marketing Digital">
-  <meta property="og:description" content="Tráfego pago, landing pages, social media, Google Meu Negócio e CRM Kommo. Rio de Janeiro, RJ.">
-  <meta property="og:image" content="https://carloseduardoads.com.br/assets/carlos.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-  <link rel="stylesheet" href="style.css">
-  <style>html, body { margin: 0; padding: 0; background: #fff; }</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KFT75R3C');</script>
+<!-- Fim do Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Eduardo | Gestão de Tráfego Pago</title>
+<meta name="description" content="Carlos Eduardo, gestor de tráfego pago no Rio de Janeiro. Google Ads, Meta Ads, landing pages e CRM para negócios que querem vender mais.">
+<link rel="canonical" href="https://www.carloseduardoads.com.br/">
+<link rel="icon" href="/assets/carlos-96.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.carloseduardoads.com.br/">
+<meta property="og:title" content="Carlos Eduardo | Gestão de Tráfego Pago">
+<meta property="og:description" content="Carlos Eduardo, gestor de tráfego pago no Rio de Janeiro. Google Ads, Meta Ads, landing pages e CRM para negócios que querem vender mais.">
+<meta property="og:image" content="https://www.carloseduardoads.com.br/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; padding: 0; background: #F1F1F1; }
+
+/* ---------- Tokens ---------- */
+#ce-site {
+  --night: #161616; --night-2: #232323; --ink: #232323; --ink-2: #55697C;
+  --paper: #F1F1F1; --card: #FFFFFF; --line: #DCDCDC; --line-dark: #333333;
+  --blue: #6FC3FF; --blue-deep: #3FA6F0; --sky: #6FC3FF; --mint: #1DB07A; --amber: #1E5EFF; --amber-deep: #1748CC; --sun: #FFC800;
+  --display: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+  --body: 'Instrument Sans', 'Segoe UI', sans-serif;
+  --wrap: 1200px; --ease: cubic-bezier(.16,1,.3,1); --ease-in: cubic-bezier(.7,0,.84,0);
+  --m100: 100ms; --m150: 150ms; --m200: 200ms; --m300: 300ms;
+  --border-light: rgba(35,35,35,.10); --border-dark: rgba(255,255,255,.12);
+  font-family: var(--body); color: var(--ink); background: var(--paper);
+  font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; position: relative;
+}
+#ce-site *, #ce-site *::before, #ce-site *::after { box-sizing: border-box; margin: 0; padding: 0; }
+#ce-site a { color: inherit; text-decoration: none; }
+#ce-site img { max-width: 100%; display: block; }
+#ce-site ul { list-style: none; }
+#ce-site :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
+#ce-site .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+#ce-site h1, #ce-site h2, #ce-site h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+#ce-site h2 { font-size: clamp(36px, 5vw, 64px); max-width: 15ch; }
+#ce-site h3 { letter-spacing: -0.01em; }
+#ce-site .lead { font-size: 18px; line-height: 1.5; max-width: 56ch; }
+#ce-site .meta, #ce-site small { font-size: 14px; line-height: 1.5; }
+#ce-site .light { background: var(--paper); color: var(--ink); }
+#ce-site .light .lead { color: var(--ink-2); }
+#ce-site .dark { background: var(--night); color: #fff; }
+#ce-site .dark .lead { color: #C9C9C9; }
+
+/* ---------- Barra de progresso ---------- */
+#ce-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--amber); z-index: 999; }
+
+/* ---------- Botões ---------- */
+#ce-site .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 500; font-size: 16px; min-height: 48px; padding: 12px 24px; border-radius: 999px;
+  transition: background var(--m150) var(--ease), color var(--m150) var(--ease); cursor: pointer; border: 0; position: relative; }
+#ce-site .btn-amber { background: var(--amber); color: #fff; }
+#ce-site .btn-amber:hover { background: var(--amber-deep); }
+#ce-site .btn-blue { background: var(--blue); color: #fff; }
+#ce-site .btn-blue:hover { background: var(--blue-deep); }
+#ce-site .btn-line { box-shadow: inset 0 0 0 1.5px currentColor; }
+#ce-site .dark .btn-line:hover { background: var(--paper); color: var(--night); }
+#ce-site .light .btn-line:hover { background: var(--ink); color: var(--paper); }
+#ce-site .btn svg { width: 20px; height: 20px; }
+
+/* ---------- Nav ---------- */
+#ce-site .nav { position: sticky; top: 0; z-index: 90; background: var(--night); color: #fff; border-bottom: 1px solid var(--border-dark); }
+#ce-site .nav.scrolled { background: var(--night); }
+#ce-site .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+#ce-site .brand { font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+#ce-site .brand i { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); }
+#ce-site .nav-links { display: flex; gap: 8px; font-size: 14px; font-weight: 500; color: #C9C9C9; }
+#ce-site .nav-links a { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; transition: color var(--m150) var(--ease); }
+#ce-site .nav-links a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 8px; height: 1px; background: var(--amber); transform: scaleX(0); transform-origin: left; transition: transform var(--m200) var(--ease); }
+#ce-site .nav-links a:hover { color: #fff; }
+#ce-site .nav-links a:hover::after { transform: scaleX(1); }
+#ce-site .nav .btn { min-height: 44px; padding: 10px 16px; font-size: 14px; }
+#ce-site .menu-btn { display: none; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: 999px; border: 1px solid var(--border-dark); background: transparent; color: #fff; cursor: pointer; font: inherit; font-size: 14px; font-weight: 500; padding: 0 12px; }
+#ce-site .menu-panel { display: none; border-top: 1px solid var(--border-dark); background: var(--night); }
+#ce-site .menu-panel a { display: flex; align-items: center; min-height: 48px; padding: 0 28px; font-size: 16px; color: #fff; border-bottom: 1px solid var(--border-dark); }
+#ce-site .nav.open .menu-panel { display: block; }
+
+/* ---------- Hero ---------- */
+#ce-site .hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 64px 0 112px; overflow: hidden; }
+#ce-site .hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+#ce-site .hero-who { display: flex; align-items: center; gap: 12px; font-size: 14px; color: #C9C9C9; margin-bottom: 32px; opacity: 0; animation: ce-fade var(--m300) .1s var(--ease) forwards; }
+#ce-site .hero-who img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; }
+#ce-site .hero-who b { color: #fff; font-weight: 500; }
+#ce-site .hero h1 { font-size: clamp(44px, 6.4vw, 92px); max-width: 11ch; line-height: 1.1; }
+#ce-site .hero h1 .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+#ce-site .hero h1 .w span { display: inline-block; transform: translateY(110%); animation: ce-rise .6s var(--ease) forwards; } /* exceção óptica documentada: único momento de abertura da página */
+#ce-site .hero h1 .hl { color: var(--amber); }
+#ce-site .hero .lead { margin: 32px 0 40px; opacity: 0; animation: ce-fade var(--m300) .7s var(--ease) forwards; }
+#ce-site .hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; opacity: 0; animation: ce-fade var(--m300) .85s var(--ease) forwards; }
+#ce-site .hero-note { margin-top: 20px; font-size: 14px; line-height: 1.5; color: #A8A8A8; max-width: 46ch; opacity: 0; animation: ce-fade var(--m300) 1s var(--ease) forwards; }
+/* painel: anúncios chegando nas pessoas */
+#ce-site .viz { position: relative; background: var(--night-2); border: 1px solid var(--border-dark); box-shadow: inset 0 1px 0 rgba(255,255,255,.06); border-radius: 32px; padding: 24px; opacity: 0; animation: ce-fade var(--m300) .5s var(--ease) forwards; }
+#ce-site .viz-head { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #C9C9C9; margin-bottom: 8px; }
+#ce-site .viz-head .live { display: inline-flex; align-items: center; gap: 8px; color: #fff; font-weight: 500; }
+#ce-site .viz-head .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); }
+#ce-site .viz canvas { display: block; width: 100%; height: 400px; }
+#ce-site .viz-foot { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; border-top: 1px solid var(--border-dark); padding-top: 16px; margin-top: 8px; }
+#ce-site .viz-foot b { display: block; font-family: var(--display); font-weight: 600; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: #fff; }
+#ce-site .viz-foot b.c { color: var(--mint); }
+#ce-site .viz-foot small { color: #A8A8A8; font-size: 12px; line-height: 1.4; display: block; margin-top: 4px; }
+#ce-site .viz-note { font-size: 12px; line-height: 1.4; color: #8A8A8A; margin-top: 12px; }
+#ce-site .hero-foot { position: absolute; left: 0; right: 0; bottom: 32px; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 0 28px; max-width: var(--wrap); margin: 0 auto; font-size: 14px; color: #A8A8A8; opacity: 0; animation: ce-fade var(--m300) 1.2s var(--ease) forwards; }
+#ce-site .scroll-cue { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+#ce-site .scroll-cue svg { width: 16px; height: 16px; }
+@keyframes ce-rise { to { transform: none; } }
+@keyframes ce-fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Faixa ---------- */
+#ce-site .strip { border-bottom: 1px solid var(--line); padding: 24px 0; background: #FFFFFF; }
+#ce-site .strip ul { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: center; }
+#ce-site .strip li { font-family: var(--display); font-weight: 600; font-size: 18px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 12px; }
+#ce-site .strip li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); }
+
+/* ---------- História: do clique à venda ---------- */
+#ce-site .story { padding: 144px 0 64px; }
+#ce-site .story-head { margin-bottom: 40px; }
+#ce-site .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+#ce-site .stage-wrap { position: sticky; top: 88px; height: calc(100svh - 112px); min-height: 520px; display: flex; flex-direction: column; }
+#ce-site .stage { flex: 1; background: var(--night-2); border: 1px solid var(--border-dark); box-shadow: inset 0 1px 0 rgba(255,255,255,.06); border-radius: 32px; position: relative; overflow: hidden; }
+#ce-site .stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 400px at 70% 20%, rgba(30,94,255,.18), transparent 60%); }
+#ce-site .scene { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; transform: translateY(8px); transition: opacity var(--m300) var(--ease), transform var(--m300) var(--ease); }
+#ce-site .scene.active { opacity: 1; transform: none; }
+#ce-site .scene svg { width: min(78%, 440px); height: auto; overflow: visible; }
+#ce-site .stage-meter { display: flex; gap: 8px; margin-top: 16px; }
+#ce-site .stage-meter i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); position: relative; overflow: hidden; }
+#ce-site .stage-meter i::after { content: ""; position: absolute; inset: 0; background: var(--amber); transform: scaleX(0); transform-origin: left; transition: transform var(--m300) var(--ease); }
+#ce-site .stage-meter i.on::after { transform: scaleX(1); }
+#ce-site .steps-col { padding-top: 10vh; }
+#ce-site .step { min-height: 80svh; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; }
+#ce-site .step small { font-family: var(--body); font-weight: 500; font-size: 14px; color: var(--amber); display: block; margin-bottom: 16px; }
+#ce-site .step h3 { font-size: clamp(32px, 3.6vw, 48px); max-width: 14ch; margin-bottom: 16px; }
+#ce-site .step p { color: var(--ink-2); max-width: 46ch; font-size: 18px; line-height: 1.5; }
+#ce-site .step .bullets { margin-top: 24px; display: grid; gap: 8px; }
+#ce-site .step .bullets li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink); font-size: 16px; }
+#ce-site .step .bullets li::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); margin-top: 9px; }
+
+/* cenas SVG */
+#ce-site .scene .ad { fill: #2C2C2C; stroke: #444; stroke-width: 1.5; }
+#ce-site .scene .txt { fill: #4A4A4A; }
+#ce-site .scene .cta { fill: var(--amber); }
+#ce-site .scene .cursor { fill: #fff; stroke: var(--night); stroke-width: 1.5; opacity: 0; }
+#ce-site .scene.active .cursor { animation: ce-cursor 2s var(--ease) forwards; }
+#ce-site .scene .ring { fill: none; stroke: var(--amber); stroke-width: 2; opacity: 0; transform-origin: 300px 232px; }
+#ce-site .scene.active .ring { animation: ce-ring .6s .9s ease-out forwards; }
+#ce-site .scene.active .ring.r2 { animation-delay: 1.05s; }
+@keyframes ce-cursor { 0% { opacity: 0; transform: translate(120px, 110px); } 15% { opacity: 1; } 42% { transform: translate(0,0); } 47% { transform: translate(0,0) scale(.9); } 52% { transform: translate(0,0) scale(1); } 100% { opacity: 1; transform: translate(0,0); } }
+@keyframes ce-ring { 0% { opacity: .9; transform: scale(.2); } 100% { opacity: 0; transform: scale(2.2); } }
+#ce-site .scene .phone { fill: #161616; stroke: #444; stroke-width: 2; }
+#ce-site .scene .blk { fill: #3A3A3A; transform-origin: center; opacity: 0; }
+#ce-site .scene .blk.hd { fill: #fff; }
+#ce-site .scene .blk.img { fill: var(--sun); }
+#ce-site .scene .blk.btn { fill: var(--amber); }
+#ce-site .scene.active .blk { animation: ce-blk var(--m300) var(--ease) forwards; }
+#ce-site .scene.active .blk:nth-of-type(2) { animation-delay: .15s; } #ce-site .scene.active .blk:nth-of-type(3) { animation-delay: .3s; }
+#ce-site .scene.active .blk:nth-of-type(4) { animation-delay: .45s; } #ce-site .scene.active .blk:nth-of-type(5) { animation-delay: .6s; }
+#ce-site .scene.active .blk:nth-of-type(6) { animation-delay: .8s; }
+@keyframes ce-blk { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+#ce-site .scene .bub { opacity: 0; transform-origin: left bottom; }
+#ce-site .scene .bub.me { transform-origin: right bottom; }
+#ce-site .scene .bub rect { fill: #3A3A3A; }
+#ce-site .scene .bub.me rect { fill: #1E7A5B; }
+#ce-site .scene .bub line { stroke: #7A7A7A; stroke-width: 6; stroke-linecap: round; }
+#ce-site .scene .bub.me line { stroke: #9BE3C6; }
+#ce-site .scene.active .bub { animation: ce-bub var(--m300) var(--ease) forwards; }
+#ce-site .scene.active .bub:nth-of-type(2) { animation-delay: .7s; } #ce-site .scene.active .bub:nth-of-type(3) { animation-delay: 1.4s; } #ce-site .scene.active .bub:nth-of-type(4) { animation-delay: 2.1s; }
+@keyframes ce-bub { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+#ce-site .scene .chk-c { fill: none; stroke: var(--mint); stroke-width: 6; stroke-dasharray: 440; stroke-dashoffset: 440; }
+#ce-site .scene .chk { fill: none; stroke: var(--mint); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 90; stroke-dashoffset: 90; }
+#ce-site .scene.active .chk-c { animation: ce-draw .6s var(--ease) forwards; } /* desenho de traço, exceção óptica */
+#ce-site .scene.active .chk { animation: ce-draw var(--m300) .6s var(--ease) forwards; }
+#ce-site .scene .col { fill: var(--blue); transform-origin: bottom; transform: scaleY(0); }
+#ce-site .scene .col.top { fill: var(--sun); }
+#ce-site .scene.active .col { animation: ce-grow .6s var(--ease) forwards; }
+#ce-site .scene.active .col:nth-of-type(2) { animation-delay: .15s; } #ce-site .scene.active .col:nth-of-type(3) { animation-delay: .3s; }
+#ce-site .scene.active .col:nth-of-type(4) { animation-delay: .45s; } #ce-site .scene.active .col:nth-of-type(5) { animation-delay: .6s; }
+@keyframes ce-draw { to { stroke-dashoffset: 0; } }
+@keyframes ce-grow { to { transform: scaleY(1); } }
+#ce-site .scene .spark { fill: var(--sun); opacity: 0; }
+#ce-site .scene.active .spark { animation: ce-spark .6s 1s ease-out forwards; }
+#ce-site .scene.active .spark:nth-of-type(2) { animation-delay: 1.15s; } #ce-site .scene.active .spark:nth-of-type(3) { animation-delay: 1.3s; }
+@keyframes ce-spark { 0% { opacity: 0; transform: translateY(0) scale(.5); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-50px) scale(1.4); } }
+
+/* ---------- Números ---------- */
+#ce-site .numbers { padding: 64px 0 96px; }
+#ce-site .numbers .wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+#ce-site .num { border-top: 1px solid var(--ink); padding-top: 24px; }
+#ce-site .num b { font-family: var(--display); font-weight: 600; font-size: clamp(56px, 7vw, 96px); letter-spacing: -0.03em; line-height: 1.1; display: block; font-variant-numeric: tabular-nums; }
+#ce-site .num b em { font-style: normal; color: var(--amber); }
+#ce-site .num p { color: var(--ink-2); margin-top: 8px; max-width: 26ch; }
+
+/* ---------- Resultados ---------- */
+#ce-site .results { padding: 128px 0; }
+#ce-site .results-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap; margin-bottom: 64px; }
+#ce-site .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+#ce-site .case { background: var(--card); border: 1px solid var(--border-light); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 24px; position: relative;
+  box-shadow: 0 1px 3px rgba(15,26,46,.06); transition: border-color var(--m150) var(--ease), transform var(--m200) var(--ease), box-shadow var(--m200) var(--ease); }
+@media (hover: hover) { #ce-site .case:hover { border-color: rgba(15,26,46,.22); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(15,26,46,.07); } }
+#ce-site .case-tag { align-self: flex-start; font-size: 12px; line-height: 1.4; font-weight: 500; color: #8A5A00; background: #FFF1D1; padding: 4px 8px; border-radius: 6px; margin-bottom: -8px; }
+#ce-site .case h3 { font-size: 24px; max-width: 18ch; }
+#ce-site .case .meta { color: var(--ink-2); margin-top: 4px; }
+#ce-site .big { font-family: var(--display); font-weight: 600; font-size: 56px; letter-spacing: -0.03em; line-height: 1.1; color: var(--amber); font-variant-numeric: tabular-nums; }
+#ce-site .bars { display: grid; gap: 8px; }
+#ce-site .bar { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+#ce-site .bar .track { height: 8px; background: #E7EBF0; border-radius: 99px; overflow: hidden; }
+#ce-site .bar .fill { height: 100%; width: 100%; border-radius: 99px; background: #AEB8C9; transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); } /* preenchimento de gráfico, exceção óptica */
+#ce-site .bar.after .fill { background: var(--ink); }
+#ce-site .bar b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* ---------- Serviços ---------- */
+#ce-site .services { padding: 64px 0 144px; }
+#ce-site .services .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
+#ce-site .services .ce-sticky { position: sticky; top: 112px; }
+#ce-site .services .lead { margin-top: 24px; }
+#ce-site .svc-cta { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-light); }
+#ce-site .svc-cta p { font-size: 16px; color: var(--ink-2); max-width: 34ch; margin-bottom: 20px; }
+#ce-site .svc-list { border: 1px solid var(--border-light); border-radius: 24px; background: var(--card); overflow: hidden; }
+#ce-site .svc { border-top: 1px solid var(--border-light); }
+#ce-site .svc:first-child { border-top: 0; }
+#ce-site .svc button { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 40px 1fr 44px; align-items: center; gap: 16px;
+  padding: 24px; cursor: pointer; font-family: var(--display); font-weight: 600; font-size: clamp(20px, 2.2vw, 28px); letter-spacing: -0.01em; transition: background var(--m150) var(--ease); }
+@media (hover: hover) { #ce-site .svc button:hover { background: #F6F8FA; } }
+#ce-site .svc button:focus-visible { outline: 3px solid var(--amber); outline-offset: -3px; }
+#ce-site .svc .n { font-family: var(--body); font-size: 14px; color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
+#ce-site .svc .plus { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border-light); position: relative; transition: background var(--m150) var(--ease), color var(--m150) var(--ease), transform var(--m200) var(--ease); justify-self: end; }
+#ce-site .svc .plus::before, #ce-site .svc .plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; background: currentColor; transform: translate(-50%,-50%); }
+#ce-site .svc .plus::after { transform: translate(-50%,-50%) rotate(90deg); }
+#ce-site .svc.open .plus { background: var(--amber); color: #fff; border-color: var(--amber); transform: rotate(45deg); }
+#ce-site .svc .panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--m300) var(--ease); } /* altura do acordeão, exceção documentada */
+#ce-site .svc.open .panel { grid-template-rows: 1fr; }
+#ce-site .svc .panel > div { overflow: hidden; }
+#ce-site .svc .panel p { color: var(--ink-2); max-width: 54ch; padding: 0 24px 8px 80px; }
+#ce-site .tags { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0 24px 24px 80px; font-size: 14px; color: var(--ink-2); }
+#ce-site .tags span { display: inline-flex; align-items: center; gap: 8px; }
+#ce-site .tags span + span::before { content: ""; width: 3px; height: 3px; border-radius: 50%; background: var(--ink-2); }
+
+/* ---------- Portfólio e depoimentos ---------- */
+/* ---------- Perguntas frequentes ---------- */
+#ce-site .faq { padding: 0 0 144px; }
+#ce-site .faq .wrap { max-width: 880px; }
+#ce-site .faq h2 { margin-bottom: 48px; }
+#ce-site .faq .svc button { font-size: clamp(17px, 1.8vw, 21px); }
+#ce-site .faq .svc .panel p { padding-bottom: 24px; max-width: none; }
+
+#ce-site .is-empty { display: none !important; }
+#ce-site .folio-sec, #ce-site .quotes-sec { padding: 0 0 144px; }
+#ce-site .folio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+#ce-site .folio a { display: block; background: var(--card); border: 1px solid var(--border-light); border-radius: 24px; overflow: hidden; box-shadow: 0 1px 3px rgba(15,26,46,.06); transition: transform var(--m200) var(--ease), border-color var(--m150) var(--ease); }
+@media (hover: hover) { #ce-site .folio a:hover { transform: translateY(-2px); border-color: rgba(15,26,46,.22); } }
+#ce-site .folio .shot { aspect-ratio: 4/3; background: #D5DCE5; overflow: hidden; }
+#ce-site .folio .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+#ce-site .folio .info { padding: 20px 24px 24px; }
+#ce-site .folio h3 { font-size: 20px; }
+#ce-site .folio p { color: var(--ink-2); font-size: 14px; margin-top: 4px; }
+#ce-site .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+#ce-site .quote { background: var(--card); border: 1px solid var(--border-light); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; box-shadow: 0 1px 3px rgba(15,26,46,.06); }
+#ce-site .quote blockquote { font-family: var(--display); font-size: 20px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+#ce-site .quote figcaption { font-size: 14px; color: var(--ink-2); }
+#ce-site .quote figcaption b { color: var(--ink); display: block; }
+
+
+/* ---------- Depoimentos: prints do WhatsApp em carrossel ---------- */
+#ce-site .fb-marquee { margin-top: 48px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+#ce-site .fb-track { display: flex; width: max-content; animation: ce-fb 80s linear infinite; }
+#ce-site .fb-marquee:hover .fb-track, #ce-site .fb-marquee:focus-within .fb-track { animation-play-state: paused; }
+#ce-site .fb-group { display: flex; align-items: center; gap: 24px; padding-right: 24px; }
+#ce-site .fb-print { flex: none; display: block; border-radius: 24px; overflow: hidden; background: #0B141A; border: 1px solid var(--border-light); box-shadow: 0 8px 24px rgba(15,26,46,.10); transition: transform var(--m200) var(--ease); }
+@media (hover: hover) { #ce-site .fb-print:hover { transform: translateY(-2px); } }
+#ce-site .fb-print img { display: block; width: auto; height: auto; max-height: 400px; max-width: 480px; }
+@keyframes ce-fb { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 620px) {
+  #ce-site .fb-print { border-radius: 16px; }
+  #ce-site .fb-print img { max-height: 340px; max-width: 80vw; }
+  #ce-site .fb-group { gap: 16px; padding-right: 16px; }
+  #ce-site .fb-track { animation-duration: 60s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ce-site .fb-marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; padding: 0 20px 16px; }
+  #ce-site .fb-group[aria-hidden="true"] { display: none; }
+}
+
+/* ---------- Sobre (texto que acende ao rolar) ---------- */
+#ce-site .about { padding: 144px 0; }
+#ce-site .about .wrap { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; align-items: center; }
+#ce-site .about .photo { border-radius: 32px; overflow: hidden; aspect-ratio: 4/5; background: #E4E4E4; position: relative; border: 1px solid var(--border-light); }
+#ce-site .about .photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+#ce-site .glow { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 3.2vw, 44px); line-height: 1.2; letter-spacing: -0.02em; max-width: 24ch; }
+#ce-site .glow .wd { color: #C4C4C4; transition: color var(--m200) var(--ease); }
+#ce-site .glow .wd.lit { color: var(--ink); }
+#ce-site .glow .wd.lit.k { color: var(--amber); }
+#ce-site .about .exp { margin-top: 48px; border-left: 2px solid var(--amber); padding-left: 24px; }
+#ce-site .about .exp small { color: var(--amber); font-weight: 500; }
+#ce-site .about .exp h3 { font-size: 22px; margin: 4px 0 8px; }
+#ce-site .about .exp p { color: var(--ink-2); font-size: 16px; }
+
+/* ---------- Certificações ---------- */
+#ce-site .certs-sec { padding: 0 0 144px; }
+#ce-site .certs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
+#ce-site .cert { border: 1px solid var(--border-light); background: var(--card); box-shadow: 0 1px 3px rgba(35,35,35,.06); border-radius: 20px; padding: 24px; display: flex; gap: 16px; align-items: center; }
+#ce-site .cert img { width: 48px; height: 48px; object-fit: contain; flex: none; background: var(--paper); border-radius: 12px; padding: 8px; }
+#ce-site .cert b { display: block; font-weight: 500; font-size: 16px; line-height: 1.3; }
+#ce-site .cert small { color: var(--ink-2); }
+#ce-site .link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; font-weight: 500; color: var(--amber); text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---------- CTA final ---------- */
+#ce-site .final { position: relative; padding: 160px 0 144px; text-align: center; overflow: hidden; }
+#ce-site .final .blob { position: absolute; width: 700px; height: 700px; border-radius: 50%; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  background: radial-gradient(circle, rgba(30,94,255,.28), rgba(30,94,255,0) 60%); pointer-events: none; transition: transform var(--m300) var(--ease); }
+#ce-site .final .wrap { position: relative; }
+#ce-site .final h2 { margin: 0 auto; max-width: 14ch; font-size: clamp(44px, 7.5vw, 104px); }
+#ce-site .final .lead { margin: 32px auto 40px; }
+#ce-site .final .ctas { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+#ce-site .final .btn-amber { min-height: 56px; padding: 16px 32px; font-size: 18px; }
+#ce-site .final .mail { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; color: #C9C9C9; font-size: 16px; text-decoration: underline; text-underline-offset: 4px; }
+#ce-site .foot { background: var(--night); border-top: 1px solid var(--border-dark); padding: 16px 0; font-size: 14px; color: #A8A8A8; }
+#ce-site .foot .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+#ce-site .foot nav { display: flex; gap: 8px; }
+#ce-site .foot a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
+#ce-site .foot a:hover { color: #fff; }
+
+
+/* ---------- Rodapé: marca em retícula (porte do Halftone Wordmark Footer) ---------- */
+#ce-site .hwf-root { position: relative; width: 100%; height: 560px; overflow: hidden; isolation: isolate; background: var(--night); color: #E9E4DA; }
+#ce-site .hwf-root canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; max-width: none; }
+#ce-site .hwf-top { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr)); gap: 24px;
+  padding: 40px 44px 0; font-family: var(--body); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; line-height: 1.75; }
+#ce-site .hwf-brand strong { display: block; font-weight: 500; }
+#ce-site .hwf-brand span { opacity: .5; }
+#ce-site .hwf-ent { margin: 12px 0 0; font-size: 12px; line-height: 1.5; letter-spacing: 0; text-transform: none; opacity: .6; max-width: 46ch; }
+#ce-site .hwf-col h3 { margin: 0 0 4px; font: inherit; letter-spacing: inherit; opacity: .45; font-weight: 500; }
+#ce-site .hwf-col ul { list-style: none; margin: 0; padding: 0; }
+#ce-site .hwf-col li { display: block; }
+#ce-site .hwf-link, #ce-site .hwf-up { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; opacity: .8; background: none; border: 0; padding: 0;
+  font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+  background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px; background-repeat: no-repeat; background-position: 0 100%;
+  transition: opacity var(--m150) var(--ease), background-size var(--m300) var(--ease); }
+#ce-site a.hwf-link:hover, #ce-site .hwf-up:hover { opacity: 1; background-size: 100% 1px; }
+#ce-site a.hwf-link:focus-visible, #ce-site .hwf-up:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; opacity: 1; }
+#ce-site .hwf-rule { position: relative; z-index: 1; display: flex; justify-content: flex-end; align-items: center; gap: 16px; margin: 24px 44px 0; padding-top: 12px;
+  border-top: 1px solid rgba(233,228,218,.16); font-family: var(--body); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+#ce-site .hwf-mail { text-transform: none; letter-spacing: .04em; overflow-wrap: anywhere; }
+#ce-site .hwf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 720px) {
+  #ce-site .hwf-root { height: auto; display: flex; flex-direction: column; }
+  #ce-site .hwf-root canvas { position: relative; inset: auto; order: 9; height: 96px; margin-top: 24px; }
+  #ce-site .hwf-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 16px; padding: 32px 20px 0; }
+  #ce-site .hwf-brand { grid-column: 1 / -1; }
+  #ce-site .hwf-ent { max-width: none; }
+  #ce-site .hwf-rule { margin: 16px 20px 0; }
+}
+
+/* Botão flutuante WhatsApp */
+#ce-site .wa-float { position: fixed; right: 24px; bottom: 24px; z-index: 80; width: 60px; height: 60px; border-radius: 50%; background: #25D366; color: #fff;
+  display: grid; place-items: center; box-shadow: 0 4px 16px rgba(0,0,0,.3); transition: background var(--m150) var(--ease); }
+#ce-site .wa-float:hover { background: #1FBF5B; }
+#ce-site .wa-float svg { width: 30px; height: 30px; }
+
+/* Revelação por rolagem */
+#ce-site .reveal { opacity: 0; transform: translateY(8px); transition: opacity var(--m300) var(--ease), transform var(--m300) var(--ease); }
+#ce-site .reveal.in { opacity: 1; transform: none; }
+#ce-site .reveal.d1 { transition-delay: 50ms; } #ce-site .reveal.d2 { transition-delay: 100ms; } #ce-site .reveal.d3 { transition-delay: 150ms; }
+#ce-site h2.split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+#ce-site h2.split .w span { display: inline-block; transform: translateY(110%); transition: transform var(--m300) var(--ease); }
+#ce-site h2.split.in .w span { transform: none; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 980px) {
+  #ce-site .story-grid, #ce-site .services .wrap, #ce-site .about .wrap, #ce-site .hero .wrap { grid-template-columns: 1fr; }
+  #ce-site .viz canvas { height: 320px; }
+  #ce-site .stage-wrap { display: none; }
+  #ce-site .steps-col { padding-top: 0; }
+  #ce-site .step { min-height: 0; padding: 36px 0; }
+  #ce-site .story-grid { gap: 0; }
+  #ce-site .step-stage { position: relative; height: 210px; margin-bottom: 28px; overflow: hidden;
+    background: var(--night-2); border: 1px solid var(--border-dark); border-radius: 24px; box-shadow: inset 0 1px 0 rgba(255,255,255,.06); }
+  #ce-site .step-stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(420px 260px at 70% 20%, rgba(30,94,255,.16), transparent 60%); }
+  #ce-site .step-stage .scene { position: absolute; inset: 0; display: grid; place-items: center; }
+  #ce-site .step-stage .scene svg { width: min(72%, 300px); }
+  #ce-site .cases, #ce-site .folio, #ce-site .quotes, #ce-site .certs { grid-template-columns: 1fr; }
+  #ce-site .services .ce-sticky { position: static; }
+  #ce-site .svc-cta { margin-top: 24px; }
+  #ce-site .svc-cta .btn { width: 100%; }
+  #ce-site .nav-links { display: none; }
+  #ce-site .menu-btn { display: inline-flex; }
+  #ce-site .about .photo { max-width: 420px; }
+  #ce-site .svc .panel p, #ce-site .tags { padding-left: 24px; }
+}
+@media (max-width: 620px) {
+  #ce-site .wrap { padding: 0 20px; }
+  #ce-site .hero { padding: 40px 0 112px; }
+  #ce-site .viz { padding: 16px; border-radius: 24px; }
+  #ce-site .viz canvas { height: 260px; }
+  #ce-site .viz-foot b { font-size: 22px; }
+  #ce-site .hero-who { align-items: flex-start; }
+  #ce-site .hero-foot { padding: 0 20px; }
+  #ce-site .hero-foot .right { display: none; }
+  #ce-site .numbers .wrap { grid-template-columns: 1fr; }
+  #ce-site .results, #ce-site .about { padding: 96px 0; }
+  #ce-site .services, #ce-site .certs-sec, #ce-site .folio-sec, #ce-site .quotes-sec { padding-bottom: 96px; }
+  #ce-site .story { padding-top: 96px; }
+  #ce-site .nav .btn span { display: none; }
+  #ce-site .nav .btn { padding: 10px; min-width: 44px; }
+  #ce-site .menu-panel a { padding: 0 20px; }
+  #ce-site .svc button { grid-template-columns: 1fr 44px; padding: 20px; }
+  #ce-site .faq { padding-bottom: 96px; }
+  #ce-site .svc .n { display: none; }
+  #ce-site .svc .panel p, #ce-site .tags { padding-left: 20px; padding-right: 20px; }
+  #ce-site .case { padding: 24px; }
+  #ce-site .final .btn-amber { width: 100%; }
+  #ce-site .wa-float { display: none; }
+  #ce-site .viz-head .ao-vivo { display: none; }
+  #ce-site .viz-head .live { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ce-site *, #ce-site *::before, #ce-site *::after { animation: none !important; transition: none !important; }
+  #ce-site .hero h1 .w span, #ce-site .hero .lead, #ce-site .hero .ctas, #ce-site .hero-who, #ce-site .hero-foot, #ce-site .reveal, #ce-site h2.split .w span { opacity: 1 !important; transform: none !important; }
+  #ce-site .scene .blk, #ce-site .scene .bub, #ce-site .scene .cursor { opacity: 1 !important; }
+  #ce-site .scene .col { transform: none !important; }
+  #ce-site .scene .chk-c, #ce-site .scene .chk { stroke-dashoffset: 0 !important; }
+  #ce-site .glow .wd { color: var(--ink) !important; }
+  #ce-site .bar .fill { transform: none !important; }
+}
+</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://www.carloseduardoads.com.br/#website","url":"https://www.carloseduardoads.com.br/","name":"Carlos Eduardo | Gestão de Tráfego Pago","inLanguage":"pt-BR","publisher":{"@id":"https://www.carloseduardoads.com.br/#person"}},
+ {"@type":"Person","@id":"https://www.carloseduardoads.com.br/#person","name":"Carlos Eduardo","url":"https://www.carloseduardoads.com.br/","jobTitle":"Gestor de tráfego pago","description":"Gestor de tráfego pago no Rio de Janeiro, especialista em Google Ads e Meta Ads, certificado pelo Subido de Tráfego (Pedro Sobral). Atende negócios de qualquer segmento que querem vender mais, com experiência em saúde, estética e salões de beleza.","email":"mailto:cealencar95@gmail.com","telephone":"+55-21-97510-4748","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"},"knowsAbout":["Google Ads","Meta Ads","Tráfego pago","Landing pages","Google Tag Manager","CRM para WhatsApp","Kommo CRM"],"sameAs":["https://www.linkedin.com/in/carlos-eduardo-a-94712b100/"]},
+ {"@type":"ProfessionalService","@id":"https://www.carloseduardoads.com.br/#service","name":"Carlos Eduardo | Gestão de Tráfego Pago","url":"https://www.carloseduardoads.com.br/","description":"Gestão de tráfego pago no Google Ads e Meta Ads, criação de landing pages, organização de perfil no Instagram e implantação de CRM integrado ao WhatsApp.","founder":{"@id":"https://www.carloseduardoads.com.br/#person"},"telephone":"+55-21-97510-4748","email":"mailto:cealencar95@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Rio de Janeiro"},{"@type":"Country","name":"Brasil"}],"contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+55-21-97510-4748","url":"https://wa.me/5521975104748","availableLanguage":"pt-BR"},"sameAs":["https://www.linkedin.com/in/carlos-eduardo-a-94712b100/"]}
+]}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Quanto custa contratar a gestão de tráfego?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Não trabalho com tabela de preço, porque o valor depende do que a sua operação precisa: quantas plataformas entram, quantas campanhas e o tamanho do negócio. O caminho é este: você me manda o link do seu site ou do seu Instagram, eu faço a análise gratuita, marcamos uma conversa e eu apresento um planejamento com o valor em cima do que encontrei. A gestão é sempre separada da verba de anúncios, que você paga direto para o Google ou para a Meta."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Qual a verba mínima para começar a anunciar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depende do custo por clique do seu segmento e da sua região, não existe valor único. A conta que eu uso é esta: a verba precisa cobrir de 30 a 50 cliques por semana, que é o mínimo para a plataforma aprender quem converte, mais uma folga no primeiro mês para testar criativos. Com o seu serviço e a sua cidade eu faço essa conta e te mostro antes de qualquer contrato."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "A verba de anúncio está inclusa no valor da gestão?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Não, são duas coisas separadas. A gestão é o meu trabalho; a verba é o dinheiro que vai para o Google e para a Meta. A verba fica sempre no seu cartão e na sua conta de anúncios, com acesso seu. Assim você enxerga cada centavo e a conta continua sua se um dia a gente parar de trabalhar junto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Em quanto tempo aparece resultado?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Os primeiros contatos costumam chegar na primeira semana depois que as campanhas sobem. Um custo por contato estável leva de 30 a 60 dias, porque as plataformas precisam de volume de dados para encontrar quem compra. Quem promete venda garantida na primeira semana está vendendo sorte, não gestão."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Você atende fora do Rio de Janeiro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sim. Moro no Rio de Janeiro e atendo o Brasil inteiro de forma remota, além de clientes fora do país. Reuniões por chamada, acompanhamento pelo WhatsApp e relatório mensal. Para negócio local, a campanha é configurada por raio ou por bairro, em qualquer cidade."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Preciso ter site para anunciar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Não é obrigatório. Dá para anunciar levando a pessoa direto para o WhatsApp, e é assim que eu costumo começar quando a verba é menor. Uma landing page costuma baixar o custo por contato, porque filtra curioso e permite medir a conversão com precisão, mas ela entra quando o volume justifica."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFT75R3C" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div id="ce-progress" aria-hidden="true"></div>
 
-<div id="ce-portfolio">
+<div id="ce-site">
 
-  <nav class="ce-nav">
-    <div class="ce-nav-logo">Carlos <span>Eduardo</span></div>
-    <ul class="ce-nav-links">
-      <li><a onclick="document.getElementById('servicos').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Serviços</a></li>
-      <li><a onclick="document.getElementById('sobre').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Sobre</a></li>
-      <li><a onclick="document.getElementById('certificados').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Certificações</a></li>
-      <li><a onclick="document.getElementById('experiencia').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Experiência</a></li>
-      <li><a onclick="document.getElementById('feedbacks').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Feedbacks</a></li>
-      <li><a onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">Contato</a></li>
-    </ul>
-    <a onclick="window.open('https://wa.me/5521975104748','_blank')" class="ce-nav-cta" style="cursor:pointer;">Falar comigo</a>
+  <nav class="nav" id="ce-nav">
+    <div class="wrap">
+      <a class="brand" href="#ce-top"><i></i>Carlos Eduardo</a>
+      <div class="nav-links">
+        <a href="#ce-historia">Como funciona</a>
+        <a href="#ce-resultados" style="display:none">Resultados</a>
+        <a href="#ce-servicos">Serviços</a>
+        <a href="#ce-trabalhos" style="display:none">Portfólio</a>
+        <a href="#ce-depoimentos">Depoimentos</a>
+        <a href="#ce-sobre">Sobre</a>
+        <a href="#ce-faq">Dúvidas</a>
+      </div>
+      <a class="btn btn-amber ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20vim%20pelo%20seu%20site." rel="noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+        <span>Falar no WhatsApp</span>
+      </a>
+      <button class="menu-btn" id="ce-menu-btn" aria-expanded="false" aria-controls="ce-menu">Menu</button>
+    </div>
+    <div class="menu-panel" id="ce-menu">
+      <a href="#ce-historia">Ver como funciona</a>
+      <a href="#ce-resultados" style="display:none">Ver resultados</a>
+      <a href="#ce-servicos">Ver serviços</a>
+      <a href="#ce-trabalhos" style="display:none">Ver portfólio</a>
+      <a href="#ce-depoimentos">Ver depoimentos</a>
+      <a href="#ce-sobre">Conhecer o Carlos</a>
+      <a href="#ce-faq">Ver dúvidas frequentes</a>
+    </div>
   </nav>
 
-  <section class="ce-hero">
-    <div class="ce-hero-badge"><span></span> Disponível para novos projetos</div>
-    <h1>Carlos Eduardo<br><em>Marketing Digital</em></h1>
-    <p class="ce-hero-sub">Estratégias digitais completas para negócios que querem crescer online. Do tráfego pago à landing page, do design às redes sociais, tudo integrado para gerar resultado real.</p>
-    <div class="ce-hero-btns">
-      <a onclick="window.open('https://wa.me/5521975104748','_blank')" class="ce-btn-primary" style="cursor:pointer;"><i class="ti ti-brand-whatsapp"></i> Falar comigo</a>
-      <a onclick="document.getElementById('servicos').scrollIntoView({behavior:'smooth'})" class="ce-btn-secondary" style="cursor:pointer;">Ver serviços</a>
+  <!-- HERO -->
+  <div class="hero dark" id="ce-top">
+    <div class="wrap">
+      <div>
+        <div class="hero-who">
+          <img alt="Carlos Eduardo, gestor de tráfego pago no Rio de Janeiro" height="40" src="/assets/carlos-96.jpg" width="40">
+          <span><b>Carlos Eduardo</b> &#183; Gestor de tráfego pago &#183; Google Ads e Meta Ads &#183; Rio de Janeiro</span>
+        </div>
+        <h1 id="ce-h1">Seu negócio <em class="hl">vendendo mais,</em> todo mês.</h1>
+        <p class="lead">Sou Carlos Eduardo, gestor de tráfego pago no Rio de Janeiro. Crio e gerencio anúncios no Google Ads e no Meta Ads para negócios de qualquer segmento, com landing page, perfil organizado e CRM no WhatsApp trabalhando juntos. Atendo todo o Brasil, de forma remota.</p>
+        <div class="ctas">
+          <a class="btn btn-amber ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20quero%20um%20diagn%C3%B3stico%20do%20meu%20marketing." rel="noopener" target="_blank">Pedir um diagnóstico grátis</a>
+          <a class="btn btn-line" href="#ce-historia">Ver como funciona</a>
+        </div>
+        <p class="hero-note">Diagnóstico gratuito: análise do seu perfil, dos anúncios e da página, com três ajustes prioritários, em até 48 horas.</p>
+      </div>
+      <div class="viz" aria-label="Animação: anúncios sendo entregues a pessoas, algumas viram conversa no WhatsApp">
+        <div class="viz-head"><span class="live"><i></i>Seus anúncios chegando nas pessoas certas</span><span class="ao-vivo">ao vivo</span></div>
+        <canvas id="ce-ads" aria-hidden="true"></canvas>
+        <div class="viz-foot">
+          <div><b id="ce-k-ads">0</b><small>anúncios exibidos</small></div>
+          <div><b id="ce-k-reach">0</b><small>pessoas alcançadas</small></div>
+          <div><b class="c" id="ce-k-conv">0</b><small>conversas no WhatsApp</small></div>
+        </div>
+        <p class="viz-note">Simulação ilustrativa. Os números reais de cada cliente ficam no relatório mensal.</p>
+      </div>
     </div>
-  </section>
-
-  <div class="ce-stats">
-    <div><div class="ce-stat-num">2<span>+</span></div><div class="ce-stat-label">Anos de experiência</div></div>
-    <div><div class="ce-stat-num">150<span>+</span></div><div class="ce-stat-label">Clientes atendidos</div></div>
-    <div><div class="ce-stat-num">7</div><div class="ce-stat-label">Serviços oferecidos</div></div>
-    <div><div class="ce-stat-num"><span>100%</span></div><div class="ce-stat-label">Foco em resultado</div></div>
+    <div class="hero-foot">
+      <a class="scroll-cue" href="#ce-historia"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5"/></svg>Ver como funciona</a>
+      <span class="right">Google Ads &#183; Meta Ads &#183; Landing pages &#183; CRM</span>
+    </div>
   </div>
 
-  <section class="ce-services" id="servicos">
-    <div class="ce-services-inner">
-      <p class="ce-section-label">Serviços</p>
-      <h2 class="ce-section-title">O que eu faço por você</h2>
-      <p class="ce-section-sub">Soluções digitais completas para negócios de todos os segmentos, da presença online à geração de clientes.</p>
-      <div class="ce-services-grid">
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-ad"></i></div><h3>Tráfego Pago</h3><p>Criação e gestão de campanhas no Google Ads e Meta Ads para gerar leads qualificados, vendas e agendamentos para o seu negócio.</p><div class="ce-service-tags"><span class="ce-service-tag">Google Ads</span><span class="ce-service-tag">Meta Ads</span><span class="ce-service-tag">Performance</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-world"></i></div><h3>Criação de Landing Pages</h3><p>Criação de landing pages e páginas de vendas otimizadas para conversão, com foco em experiência do usuário e geração de leads qualificados.</p><div class="ce-service-tags"><span class="ce-service-tag">LP</span><span class="ce-service-tag">Conversão</span><span class="ce-service-tag">Leads</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-palette"></i></div><h3>Design</h3><p>Criação de identidade visual, peças para redes sociais, materiais institucionais e artes para campanhas digitais com foco em comunicação clara.</p><div class="ce-service-tags"><span class="ce-service-tag">Identidade Visual</span><span class="ce-service-tag">Social Media</span><span class="ce-service-tag">Branding</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-brand-instagram"></i></div><h3>Social Media</h3><p>Gestão completa das redes sociais com planejamento de conteúdo, produção de posts, estratégia de engajamento e crescimento de audiência.</p><div class="ce-service-tags"><span class="ce-service-tag">Instagram</span><span class="ce-service-tag">Facebook</span><span class="ce-service-tag">Conteúdo</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-map-pin"></i></div><h3>Google Meu Negócio</h3><p>Otimização e gestão do perfil no Google para aumentar a visibilidade local, atrair mais clientes na sua região e melhorar sua reputação online.</p><div class="ce-service-tags"><span class="ce-service-tag">SEO Local</span><span class="ce-service-tag">Google Maps</span><span class="ce-service-tag">Avaliações</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-chart-bar"></i></div><h3>Análise e Relatórios</h3><p>Dashboards de performance com métricas de CPC, CPL e ROAS para acompanhamento mensal e tomada de decisão baseada em dados reais.</p><div class="ce-service-tags"><span class="ce-service-tag">Analytics</span><span class="ce-service-tag">ROAS</span><span class="ce-service-tag">Dados</span></div></div>
-        <div class="ce-service-card"><div class="ce-service-icon"><i class="ti ti-messages"></i></div><h3>CRM Kommo</h3><p>Implementação e gestão do CRM Kommo integrado ao WhatsApp para automatizar o atendimento, organizar leads e aumentar a taxa de conversão do seu negócio.</p><div class="ce-service-tags"><span class="ce-service-tag">Kommo</span><span class="ce-service-tag">WhatsApp</span><span class="ce-service-tag">Automação</span></div></div>
-      </div>
-    </div>
-  </section>
+  <!-- FAIXA -->
+  <div class="strip" aria-label="Plataformas e ferramentas">
+    <div class="wrap"><ul>
+      <li>Google Ads</li><li>Meta Ads</li><li>Instagram</li><li>Landing pages</li><li>Google Meu Negócio</li><li>CRM no WhatsApp</li><li>Google Tag Manager</li><li>Relatórios</li>
+    </ul></div>
+  </div>
 
-  <section id="sobre">
-    <div class="ce-section">
-      <div class="ce-about-grid">
-        <div class="ce-about-img">
-          <img src="assets/carlos.jpg" width="760" height="1140" loading="lazy" alt="Carlos Eduardo">
+  <!-- HISTÓRIA -->
+  <section class="story light" id="ce-historia">
+    <div class="wrap">
+      <div class="story-head">
+        <h2 class="split">Do clique à venda, cada etapa tem dono.</h2>
+        <p class="lead reveal" style="margin-top:24px">A maioria dos negócios perde cliente no meio do caminho. Eu cuido do caminho inteiro.</p>
+      </div>
+      <div class="story-grid">
+        <div class="stage-wrap">
+          <div class="stage" id="ce-stage">
+            <!-- Cena 1: clique -->
+            <div class="scene active" data-scene="0">
+              <svg viewBox="0 0 440 320" aria-hidden="true">
+                <rect class="ad" x="60" y="60" width="320" height="200" rx="18"/>
+                <rect class="txt" x="90" y="92" width="170" height="14" rx="7"/>
+                <rect class="txt" x="90" y="118" width="230" height="10" rx="5"/>
+                <rect class="txt" x="90" y="138" width="200" height="10" rx="5"/>
+                <rect class="img" x="90" y="166" width="110" height="64" rx="10" fill="#22306A"/>
+                <rect class="cta" x="220" y="196" width="130" height="36" rx="18"/>
+                <circle class="ring" cx="300" cy="232" r="22"/>
+                <circle class="ring r2" cx="300" cy="232" r="22"/>
+                <path class="cursor" d="M292 222 L292 246 L298 241 L302 250 L306 248 L302 239 L310 239 Z"/>
+              </svg>
+            </div>
+            <!-- Cena 2: página -->
+            <div class="scene" data-scene="1">
+              <svg viewBox="0 0 440 320" aria-hidden="true">
+                <rect class="phone" x="150" y="10" width="140" height="300" rx="22"/>
+                <rect class="blk hd" x="170" y="44" width="80" height="12" rx="6"/>
+                <rect class="blk" x="170" y="64" width="100" height="8" rx="4"/>
+                <rect class="blk img" x="170" y="86" width="100" height="90" rx="12"/>
+                <rect class="blk" x="170" y="190" width="100" height="8" rx="4"/>
+                <rect class="blk" x="170" y="206" width="70" height="8" rx="4"/>
+                <rect class="blk btn" x="170" y="236" width="100" height="32" rx="16"/>
+              </svg>
+            </div>
+            <!-- Cena 3: conversa -->
+            <div class="scene" data-scene="2">
+              <svg viewBox="0 0 440 320" aria-hidden="true">
+                <g class="bub"><rect x="60" y="60" width="200" height="44" rx="18"/><line x1="82" y1="82" x2="230" y2="82"/></g>
+                <g class="bub me"><rect x="180" y="118" width="200" height="44" rx="18"/><line x1="202" y1="140" x2="340" y2="140"/></g>
+                <g class="bub"><rect x="60" y="176" width="150" height="44" rx="18"/><line x1="82" y1="198" x2="180" y2="198"/></g>
+                <g class="bub me"><rect x="150" y="234" width="230" height="44" rx="18"/><line x1="172" y1="256" x2="350" y2="256"/></g>
+              </svg>
+            </div>
+            <!-- Cena 4: venda -->
+            <div class="scene" data-scene="3">
+              <svg viewBox="0 0 440 320" aria-hidden="true">
+                <rect class="col" x="60" y="200" width="36" height="80" rx="8"/>
+                <rect class="col" x="110" y="170" width="36" height="110" rx="8"/>
+                <rect class="col" x="160" y="140" width="36" height="140" rx="8"/>
+                <rect class="col" x="210" y="100" width="36" height="180" rx="8"/>
+                <rect class="col top" x="260" y="50" width="36" height="230" rx="8"/>
+                <circle class="chk-c" cx="360" cy="90" r="46"/>
+                <path class="chk" d="M338 92 L354 108 L384 74"/>
+                <circle class="spark" cx="330" cy="150" r="5"/>
+                <circle class="spark" cx="395" cy="140" r="4"/>
+                <circle class="spark" cx="360" cy="165" r="3.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="stage-meter" id="ce-meter"><i class="on"></i><i></i><i></i><i></i></div>
         </div>
-        <div class="ce-about-text">
-          <p class="ce-section-label">Sobre mim</p>
-          <h2 class="ce-section-title">Marketing digital que gera resultado real.</h2>
-          <p>Sou Carlos Eduardo, profissional de marketing digital com atuação em negócios de diferentes segmentos. Desenvolvo estratégias completas para empresas que querem crescer online e conquistar mais clientes.</p>
-          <p>Meu trabalho vai do planejamento à execução, criando landing pages, gerindo redes sociais, rodando campanhas pagas e otimizando a presença local no Google. Acredito que cada negócio tem necessidades únicas, e é assim que trabalho com estratégia personalizada e foco em resultado.</p>
-          <p>Rio de Janeiro, RJ</p>
-          <div class="ce-skills-wrap">
-            <span class="ce-skill-pill">Tráfego Pago</span><span class="ce-skill-pill">Google Ads</span><span class="ce-skill-pill">Meta Ads</span><span class="ce-skill-pill">Criação de Landing Pages</span><span class="ce-skill-pill">Design</span><span class="ce-skill-pill">Social Media</span><span class="ce-skill-pill">Google Meu Negócio</span><span class="ce-skill-pill">Analytics</span><span class="ce-skill-pill">Tag Manager</span><span class="ce-skill-pill">CRM Kommo</span>
+        <div class="steps-col" id="ce-steps">
+          <div class="step" data-step="0">
+            <small>Etapa 1 &#183; Anúncio</small>
+            <h3>A pessoa certa vê seu anúncio na hora certa.</h3>
+            <p>Campanhas no Google Ads e no Meta Ads montadas por produto, serviço e região. Quem procura, encontra. Quem ainda não procura, descobre.</p>
+            <ul class="bullets"><li>Pesquisa no Google para quem já quer comprar</li><li>Instagram e Facebook para despertar o desejo</li><li>Verba controlada por resultado, não por achismo</li></ul>
+          </div>
+          <div class="step" data-step="1">
+            <small>Etapa 2 &#183; Página</small>
+            <h3>Ela cai numa página feita para convencer.</h3>
+            <p>Uma landing page rápida no celular, com uma única ação clara. Sem menu que distrai, sem texto que enrola.</p>
+            <ul class="bullets"><li>Carrega em menos de 3 segundos</li><li>Prova social e oferta na primeira tela</li><li>Botão de WhatsApp sempre à mão</li></ul>
+          </div>
+          <div class="step" data-step="2">
+            <small>Etapa 3 &#183; Atendimento</small>
+            <h3>Chama no WhatsApp e é respondida na hora.</h3>
+            <p>CRM integrado ao WhatsApp e perfil do Instagram organizado. Nenhum contato fica sem resposta e cada conversa tem histórico.</p>
+            <ul class="bullets"><li>Resposta automática fora do horário</li><li>Funil de vendas com cada lead no seu lugar</li><li>Follow-up para quem não fechou na primeira</li></ul>
+          </div>
+          <div class="step" data-step="3">
+            <small>Etapa 4 &#183; Venda e relatório</small>
+            <h3>Vira venda. E você sabe de onde ela veio.</h3>
+            <p>Rastreamento ponta a ponta com Google Tag Manager. No fim do mês, um relatório simples: quanto entrou, quanto custou cada cliente e o que muda no mês seguinte.</p>
+            <ul class="bullets"><li>Custo por lead e por venda, sem jargão</li><li>Ajustes semanais de verba, público e criativo</li><li>Conversa direta comigo, sem intermediário</li></ul>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="ce-certs" id="certificados">
-    <div class="ce-certs-inner">
-      <p class="ce-section-label">Certificados</p>
-      <h2 class="ce-section-title">Formação e qualificação</h2>
-      <p class="ce-section-sub">Certificados reconhecidos pelo mercado do Marketing digital.</p>
-      <div class="ce-certs-grid">
+  <!-- NÚMEROS -->
+  <div class="numbers light">
+    <div class="wrap">
+      <div class="num reveal"><b><span data-count="150">0</span><em>+</em></b><p>clientes atendidos em tráfego pago e marketing digital</p></div>
+      <div class="num reveal d1"><b><span data-count="7">0</span></b><p>serviços que se conectam, do anúncio ao pós-venda</p></div>
+      <div class="num reveal d2"><b><span data-count="2">0</span><em>+</em></b><p>anos gerenciando contas de varejo, serviços, saúde e beleza</p></div>
+    </div>
+  </div>
 
-        <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/details/certifications/','_blank')" class="ce-cert-tile" style="cursor:pointer;">
-          <div class="ce-cert-icon google-icon">
-            <img src="assets/google.png" width="28" height="28" alt="Google" style="object-fit:contain;">
-          </div>
-          <p class="ce-cert-tile-name">Google Ads Search</p>
-          <p class="ce-cert-tile-issuer">Google</p>
-        </a>
-
-        <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/details/certifications/','_blank')" class="ce-cert-tile" style="cursor:pointer;">
-          <div class="ce-cert-icon google-icon">
-            <img src="assets/google-ads.png" width="28" height="28" alt="Google Ads" style="object-fit:contain;">
-          </div>
-          <p class="ce-cert-tile-name">Subido de Tráfego - Google Ads</p>
-          <p class="ce-cert-tile-issuer">Pedro Sobral</p>
-        </a>
-
-        <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/details/certifications/','_blank')" class="ce-cert-tile" style="cursor:pointer;">
-          <div class="ce-cert-icon meta-icon">
-            <img src="assets/meta.png" width="28" height="28" alt="Meta" style="object-fit:contain; border-radius:4px;">
-          </div>
-          <p class="ce-cert-tile-name">Subido de Tráfego - Meta Ads</p>
-          <p class="ce-cert-tile-issuer">Pedro Sobral</p>
-        </a>
-
-        <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/details/certifications/','_blank')" class="ce-cert-tile" style="cursor:pointer;">
-          <div class="ce-cert-icon kommo-icon">
-            <span style="font-weight:800; font-size:13px; color:#6c47ff; letter-spacing:-0.5px;">K</span>
-          </div>
-          <p class="ce-cert-tile-name">Parceiro Oficial Kommo</p>
-          <p class="ce-cert-tile-issuer">Kommo CRM</p>
-        </a>
-
+  <!-- RESULTADOS -->
+  <section class="results light is-empty" id="ce-resultados" style="background:#fff">
+    <div class="wrap">
+      <div class="results-head">
+        <h2 class="split">Resultados medidos em vendas, não em curtidas.</h2>
+        <p class="lead reveal">Alguns números de contas que gerencio. Os nomes ficam em sigilo; as métricas saem direto do gerenciador de anúncios.</p>
       </div>
-      <div class="ce-certs-footer">
-        <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/details/certifications/','_blank')" style="cursor:pointer;">Ver todas as certificações no LinkedIn →</a>
-      </div>
+      <div class="cases" id="ce-cases"></div>
     </div>
   </section>
 
-  <section class="ce-exp" id="experiencia">
-    <div class="ce-exp-inner">
-      <p class="ce-section-label">Experiência</p>
-      <h2 class="ce-section-title">Trajetória profissional</h2>
-      <p class="ce-section-sub" style="margin-bottom:2.5rem;">Construindo presença digital e resultado para negócios de diferentes segmentos.</p>
-      <div class="ce-timeline">
-        <div class="ce-tl-item">
-          <p class="ce-tl-date">2026</p>
-          <p class="ce-tl-role">Especialista em Tráfego Pago</p>
-          <p class="ce-tl-company">Agência de Marketing, Rio de Janeiro, RJ</p>
-          <p class="ce-tl-desc">Criação e gestão de campanhas de tráfego pago no Google Ads e Meta Ads com foco no nicho de saúde, atendendo clínicas e consultórios médicos. Atuação orientada à geração de leads qualificados, controle de CAC e comunicação alinhada às normas do CFM.</p>
+  <!-- SERVIÇOS -->
+  <section class="services light" id="ce-servicos">
+    <div class="wrap">
+      <div class="ce-sticky">
+        <h2 class="split">O que entra no trabalho.</h2>
+        <p class="lead reveal">Você pode contratar uma peça ou o pacote completo. Juntos, eles fazem o lead que chega virar cliente.</p>
+        <div class="svc-cta reveal d1">
+          <p>Não sabe por onde começar? Me conte como o cliente chega até você hoje e eu digo qual peça resolve primeiro.</p>
+          <a class="btn btn-amber ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20quero%20saber%20qual%20servi%C3%A7o%20faz%20mais%20sentido%20para%20o%20meu%20neg%C3%B3cio." rel="noopener" target="_blank">Pedir um diagnóstico grátis</a>
+        </div>
+      </div>
+      <div class="svc-list" id="ce-svc"></div>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO (some sozinho enquanto a lista PORTFOLIO estiver vazia) -->
+  <section id="ce-trabalhos" class="folio-sec light is-empty">
+    <div class="wrap">
+      <h2 class="split">Páginas e projetos entregues.</h2>
+      <div class="folio" id="ce-folio"></div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS: prints reais do WhatsApp, sem edição (arquivos em assets/feedbacks/) -->
+  <section id="ce-depoimentos" class="quotes-sec light">
+    <div class="wrap">
+      <h2 class="split">Quem já trabalhou comigo.</h2>
+      <p class="lead reveal" style="margin-top:24px">Prints reais de conversas com clientes no WhatsApp. Toque em um print para ver em tamanho original.</p>
+    </div>
+    <div class="fb-marquee" aria-label="Prints de mensagens de clientes">
+      <div class="fb-track">
+        <div class="fb-group">
+          <a class="fb-print" href="/assets/feedbacks/print-4.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-4.jpg" alt="Print do WhatsApp: Resley Lopes conta que fechou um contrato de 5 mil euros com um cliente vindo do Google Ads" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-2.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-2.jpg" alt="Print do WhatsApp: Ian Moraes conta que no mês tiveram 6 vendas pelos leads dos formulários" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-5.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-5.jpg" alt="Print do WhatsApp: Dra. Laura Policena conta que atendeu duas pacientes vindas dos anúncios do tráfego" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-6.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-6.jpg" alt="Print do WhatsApp: Manuela Miranda diz que o site ficou ótimo" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-1.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-1.jpg" alt="Print do WhatsApp: Relatório semanal do Google Ads e a cliente Ingrid respondendo que está ótimo" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-3.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-3.jpg" alt="Print do WhatsApp: Resley Lopes diz que o trabalho está indo muito bem" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-7.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-7.jpg" alt="Print do WhatsApp: Ian Moraes conta que efetuaram 4 vendas vindas dos leads dos formulários" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="fb-group" aria-hidden="true">
+          <a class="fb-print" href="/assets/feedbacks/print-4.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-4.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-2.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-2.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-5.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-5.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-6.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-6.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-1.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-1.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-3.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-3.jpg" alt="" loading="lazy" decoding="async"></a>
+          <a class="fb-print" href="/assets/feedbacks/print-7.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="/assets/feedbacks/print-7.jpg" alt="" loading="lazy" decoding="async"></a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="ce-fb" id="feedbacks">
-    <div class="ce-fb-head">
-      <p class="ce-section-label">Feedbacks</p>
-      <h2 class="ce-section-title">O que os clientes dizem</h2>
-      <p class="ce-section-sub">Prints reais das conversas com clientes no WhatsApp. Clique para ampliar.</p>
-    </div>
-    <div class="ce-fb-marquee">
-      <div class="ce-fb-track">
-        <div class="ce-fb-group">
-          <a class="ce-fb-print" href="assets/feedbacks/print-4.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-4.jpg" alt="Print do WhatsApp: Resley Lopes conta que fechou um contrato de 5 mil euros com um cliente vindo do Google Ads" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-2.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-2.jpg" alt="Print do WhatsApp: Ian Moraes conta que no mês tiveram 6 vendas pelos leads dos formulários" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-5.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-5.jpg" alt="Print do WhatsApp: Dra. Laura Policena conta que atendeu duas pacientes vindas dos anúncios" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-6.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-6.jpg" alt="Print do WhatsApp: Manuela Miranda diz que o site ficou ótimo" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-1.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-1.jpg" alt="Print do WhatsApp: relatório semanal do Google Ads e resposta da cliente Ingrid dizendo que está ótimo" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-3.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-3.jpg" alt="Print do WhatsApp: Resley Lopes diz que o trabalho está indo muito bem" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-7.jpg" target="_blank" rel="noopener"><img src="assets/feedbacks/print-7.jpg" alt="Print do WhatsApp: Ian Moraes conta que efetuaram 4 vendas vindas dos leads dos formulários" loading="lazy"></a>
-        </div>
-        <div class="ce-fb-group" aria-hidden="true">
-          <a class="ce-fb-print" href="assets/feedbacks/print-4.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-4.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-2.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-2.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-5.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-5.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-6.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-6.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-1.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-1.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-3.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-3.jpg" alt="" loading="lazy"></a>
-          <a class="ce-fb-print" href="assets/feedbacks/print-7.jpg" target="_blank" rel="noopener" tabindex="-1"><img src="assets/feedbacks/print-7.jpg" alt="" loading="lazy"></a>
+  <!-- SOBRE -->
+  <section class="about light" id="ce-sobre">
+    <div class="wrap">
+      <div class="photo"><img alt="Carlos Eduardo, gestor de tráfego pago, especialista em Google Ads e Meta Ads" height="800" id="ce-photo" loading="lazy" src="/assets/carlos-800.jpg" width="640"></div>
+      <div>
+        <p class="glow" id="ce-glow">Sou Carlos Eduardo, gestor de tráfego no Rio de Janeiro. Vim da logística, onde aprendi que operação sem indicador é chute. Hoje aplico isso em negócios de vários segmentos, de salões e clínicas a lojas e prestadores de serviço: <k>cada real investido precisa voltar como venda.</k></p>
+        <div class="exp reveal">
+          <small>2026 até hoje</small>
+          <h3>Especialista em Tráfego Pago</h3>
+          <p>Agências no Rio de Janeiro, atendendo negócios de saúde, beleza, varejo e serviços, com foco em qualidade do lead e controle do custo por cliente.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="ce-section ce-cta-text">
-      <h2>Se você busca um serviço completo e personalizado, você está no lugar certo.</h2>
-      <p>Cada negócio tem a sua história, o seu público e os seus objetivos. Por isso, nada aqui é genérico. Do primeiro contato à entrega, trabalho com estratégia sob medida para o que o seu negócio realmente precisa crescer no digital.</p>
-    </div>
-  </section>
-
-  <section id="contato">
-    <div class="ce-section">
-      <div class="ce-contact-box">
-        <h2>Vamos trabalhar juntos?</h2>
-        <p>Estou disponível para novos projetos e parcerias. Fale comigo e descubra como posso ajudar o seu negócio a crescer.</p>
-        <div class="ce-contact-links">
-          <a onclick="window.open('https://wa.me/5521975104748','_blank')" class="ce-contact-link wpp" style="cursor:pointer;"><i class="ti ti-brand-whatsapp"></i> WhatsApp</a>
-          <a onclick="window.open('https://www.linkedin.com/in/carlos-eduardo-a-94712b100/','_blank')" class="ce-contact-link li" style="cursor:pointer;"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
-          <a onclick="window.location.href='mailto:cealencar95@gmail.com'" class="ce-contact-link mail" style="cursor:pointer;"><i class="ti ti-mail"></i> cealencar95@gmail.com</a>
-        </div>
+  <!-- CERTIFICAÇÕES -->
+  <section class="certs-sec light" id="ce-certs">
+    <div class="wrap">
+      <h2 class="split">Certificado por quem define as regras.</h2>
+      <div class="certs">
+        <div class="cert reveal"><img alt="Certificação Google Ads Search" height="48" loading="lazy" src="/assets/google.png" width="48"><div><b>Google Ads Search</b><small>Google</small></div></div>
+        <div class="cert reveal d1"><img alt="Certificação Subido de Tráfego em Google Ads" height="48" loading="lazy" src="/assets/google-ads.png" width="48"><div><b>Subido de Tráfego, Google Ads</b><small>Pedro Sobral</small></div></div>
+        <div class="cert reveal d2"><img alt="Certificação Subido de Tráfego em Meta Ads" height="48" loading="lazy" src="/assets/meta.png" width="48"><div><b>Subido de Tráfego, Meta Ads</b><small>Pedro Sobral</small></div></div>
+        <div class="cert reveal d3"><img alt="Parceiro oficial Kommo" height="48" loading="lazy" src="/assets/kommo.png" width="48"><div><b>Parceiro Oficial Kommo</b><small>Kommo CRM</small></div></div>
       </div>
+      <a class="link" href="https://www.linkedin.com/in/carlos-eduardo-a-94712b100/" rel="noopener" target="_blank">Ver todas as certificações no LinkedIn</a>
     </div>
   </section>
 
-  <footer class="ce-footer">© 2026 Carlos Eduardo · Marketing Digital · Rio de Janeiro, RJ</footer>
+  <!-- PERGUNTAS FREQUENTES -->
+  <section class="faq light" id="ce-faq">
+    <div class="wrap">
+      <h2 class="split">Perguntas que sempre chegam.</h2>
+      <div class="svc-list" id="ce-faq-list"></div>
+    </div>
+  </section>
 
+  <!-- CTA FINAL -->
+  <section class="final dark" id="ce-contato">
+    <div class="blob" id="ce-blob"></div>
+    <div class="wrap">
+      <h2 class="split">Vamos fazer seu negócio vender mais?</h2>
+      <p class="lead reveal">Me mande o link do seu site ou do seu Instagram. Em até 48 horas você recebe no WhatsApp uma análise do seu perfil no Google, dos seus anúncios e da sua página, com os três ajustes que eu faria primeiro. Sem custo e sem compromisso.</p>
+      <div class="ctas reveal d1">
+        <a class="btn btn-amber ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20vim%20pelo%20seu%20site%20e%20quero%20um%20diagn%C3%B3stico." rel="noopener" target="_blank">Chamar no WhatsApp</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/carlos-eduardo-a-94712b100/" rel="noopener" target="_blank">Ver LinkedIn</a>
+      </div>
+      <a class="mail reveal d2" href="mailto:cealencar95@gmail.com">Enviar e-mail para cealencar95@gmail.com</a>
+    </div>
+  </section>
+
+  <div class="hwf-root" id="ce-foot" role="contentinfo" aria-label="Rodapé">
+    <canvas id="ce-hwf" aria-hidden="true"></canvas>
+    <span class="hwf-sr">marketing</span>
+    <div class="hwf-top">
+      <div class="hwf-brand"><strong>Carlos Eduardo &#183; Gestão de tráfego</strong><span>&#169;<span id="ce-year">2026</span> &#183; Rio de Janeiro</span><p class="hwf-ent">Carlos Eduardo é gestor de tráfego pago no Rio de Janeiro, especialista em Google Ads e Meta Ads, certificado pelo Subido de Tráfego (Pedro Sobral). Atende negócios de qualquer segmento que querem vender mais, com experiência em saúde, estética e salões, e também cria landing pages, organiza perfis no Instagram e implanta CRM no WhatsApp.</p></div>
+      <nav class="hwf-col" aria-label="Navegação"><h3>Navegação</h3><ul>
+        <li><a class="hwf-link" href="#ce-historia">Como funciona</a></li>
+        <li><a class="hwf-link" href="#ce-resultados" style="display:none">Resultados</a></li>
+        <li><a class="hwf-link" href="#ce-servicos">Serviços</a></li>
+        <li><a class="hwf-link" href="#ce-depoimentos">Depoimentos</a></li>
+        <li><a class="hwf-link" href="#ce-sobre">Sobre</a></li>
+      </ul></nav>
+      <nav class="hwf-col" aria-label="Contato"><h3>Contato</h3><ul>
+        <li><a class="hwf-link ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20vim%20pelo%20seu%20site." rel="noopener" target="_blank">WhatsApp</a></li>
+        <li><a class="hwf-link hwf-mail" href="mailto:cealencar95@gmail.com">cealencar95@gmail.com</a></li>
+        <li><a class="hwf-link" href="https://www.linkedin.com/in/carlos-eduardo-a-94712b100/" rel="noopener" target="_blank">LinkedIn</a></li>
+      </ul></nav>
+      <nav class="hwf-col" aria-label="Legal"><h3>Legal</h3><ul>
+        <li><a class="hwf-link" href="/p/politica-de-privacidade.html">Política de privacidade</a></li>
+      </ul></nav>
+    </div>
+    <div class="hwf-rule"><button type="button" class="hwf-up" id="ce-up">Voltar ao topo &#8593;</button></div>
+  </div>
+
+  <a aria-label="Falar no WhatsApp" class="wa-float ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20vim%20pelo%20seu%20site." rel="noopener" target="_blank">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+  </a>
 </div>
 
+<script>
+(function () {
+  /* =========================================================
+     EDITE AQUI  |  RESULTADOS
+     Troque pelos números reais das suas contas.
+     exemplo: true mostra a etiqueta "Exemplo" no card; mude para false ao colocar o real.
+     tipo "queda" = métrica em que menor é melhor (ex.: custo por lead).
+  ========================================================= */
+  var RESULTADOS = [
+    /* Modelo, com dados REAIS da conta. Enquanto esta lista estiver vazia,
+       a seção de resultados nem aparece no site.
+    { titulo: "Clínica de estética", meta: "Google Ads &#183; Rio de Janeiro &#183; 90 dias",
+      metrica: "Custo por lead", antes: 48, depois: 21, prefixo: "R$ ", tipo: "queda" },
+    { titulo: "Loja de roupas", meta: "Meta Ads &#183; 60 dias",
+      metrica: "Vendas por mês", antes: 38, depois: 112, prefixo: "", tipo: "alta" },
+    */
+  ];
+
+  /* =========================================================
+     EDITE AQUI  |  PORTFÓLIO  (a seção aparece sozinha quando houver itens)
+     Coloque o print da página em assets/ e use o caminho, ex.: /assets/portfolio/salao-x.jpg
+     { titulo: "Landing page Salão X", descricao: "Página de agendamento", imagem: "https://...", link: "https://..." },
+  ========================================================= */
+  var PORTFOLIO = [
+  ];
+
+  var FAQ = [
+    ["Quanto custa contratar a gestão de tráfego?",
+     "Não trabalho com tabela de preço, porque o valor depende do que a sua operação precisa: quantas plataformas entram, quantas campanhas e o tamanho do negócio. O caminho é este: você me manda o link do seu site ou do seu Instagram, eu faço a análise gratuita, marcamos uma conversa e eu apresento um planejamento com o valor em cima do que encontrei. A gestão é sempre separada da verba de anúncios, que você paga direto para o Google ou para a Meta."],
+    ["Qual a verba mínima para começar a anunciar?",
+     "Depende do custo por clique do seu segmento e da sua região, não existe valor único. A conta que eu uso é esta: a verba precisa cobrir de 30 a 50 cliques por semana, que é o mínimo para a plataforma aprender quem converte, mais uma folga no primeiro mês para testar criativos. Com o seu serviço e a sua cidade eu faço essa conta e te mostro antes de qualquer contrato."],
+    ["A verba de anúncio está inclusa no valor da gestão?",
+     "Não, são duas coisas separadas. A gestão é o meu trabalho; a verba é o dinheiro que vai para o Google e para a Meta. A verba fica sempre no seu cartão e na sua conta de anúncios, com acesso seu. Assim você enxerga cada centavo e a conta continua sua se um dia a gente parar de trabalhar junto."],
+    ["Em quanto tempo aparece resultado?",
+     "Os primeiros contatos costumam chegar na primeira semana depois que as campanhas sobem. Um custo por contato estável leva de 30 a 60 dias, porque as plataformas precisam de volume de dados para encontrar quem compra. Quem promete venda garantida na primeira semana está vendendo sorte, não gestão."],
+    ["Você atende fora do Rio de Janeiro?",
+     "Sim. Moro no Rio de Janeiro e atendo o Brasil inteiro de forma remota, além de clientes fora do país. Reuniões por chamada, acompanhamento pelo WhatsApp e relatório mensal. Para negócio local, a campanha é configurada por raio ou por bairro, em qualquer cidade."],
+    ["Preciso ter site para anunciar?",
+     "Não é obrigatório. Dá para anunciar levando a pessoa direto para o WhatsApp, e é assim que eu costumo começar quando a verba é menor. Uma landing page costuma baixar o custo por contato, porque filtra curioso e permite medir a conversão com precisão, mas ela entra quando o volume justifica."]
+  ];
+
+  var SERVICOS = [
+    ["Tráfego pago", "Criação e gestão de campanhas no Google Ads e no Meta Ads para gerar contatos qualificados e vendas.", ["Google Ads", "Meta Ads", "Pesquisa", "Remarketing"]],
+    ["Landing pages", "Páginas focadas em uma única ação, rápidas no celular e escritas para transformar visita em contato.", ["Conversão", "Mobile", "Copy"]],
+    ["Social media e organização de perfil", "Perfil do Instagram organizado, bio que vende, destaques, identidade visual e posts alinhados com o que os anúncios mostram que funciona.", ["Instagram", "Identidade visual", "Criativos"]],
+    ["CRM e atendimento no WhatsApp", "Organização do atendimento com CRM integrado ao WhatsApp: funil de vendas, respostas automáticas e follow-up para nenhum contato ser esquecido.", ["Funil de vendas", "Automação", "Follow-up"]],
+    ["Google Meu Negócio", "Perfil otimizado para aparecer no mapa da sua região, com categorias, fotos e estratégia de avaliações.", ["SEO local", "Avaliações", "Google Maps"]],
+    ["Rastreamento de conversões", "Google Tag Manager, conversões do Google Ads e do Meta, eventos de WhatsApp e formulário. Sem rastreamento, não existe otimização.", ["GTM", "GA4", "Pixel e API de Conversões"]],
+    ["Relatórios e análise", "Relatório mensal com custo por lead, custo por venda e o que muda no mês seguinte. Linguagem direta, sem jargão.", ["CPL", "CPA", "ROAS"]]
+  ];
+
+  var root = document.getElementById("ce-site");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var fmt = function (n) { return Math.round(n).toLocaleString("pt-BR"); };
+  document.getElementById("ce-year").textContent = new Date().getFullYear();
+
+  /* ---------- Título com palavras subindo ---------- */
+  function splitWords(el, delayBase, step) {
+    var html = "", i = 0;
+    el.childNodes.forEach(function (n) {
+      if (n.nodeType === 3) {
+        n.textContent.split(/\s+/).filter(Boolean).forEach(function (w) { html += '<span class="w"><span style="animation-delay:' + (delayBase + i++ * step) + 's;transition-delay:' + (i * 0.06) + 's">' + w + '</span></span> '; });
+      } else if (n.nodeType === 1) {
+        n.textContent.split(/\s+/).filter(Boolean).forEach(function (w) { html += '<span class="w"><span class="' + n.className + '" style="animation-delay:' + (delayBase + i++ * step) + 's;transition-delay:' + (i * 0.06) + 's">' + w + '</span></span> '; });
+      }
+    });
+    el.innerHTML = html;
+  }
+  splitWords(document.getElementById("ce-h1"), reduce ? 0 : 0.2, 0.05);
+  root.querySelectorAll("h2.split").forEach(function (h) { splitWords(h, 0, 0); });
+
+  /* ---------- Nav, progresso ---------- */
+  var nav = document.getElementById("ce-nav"), prog = document.getElementById("ce-progress");
+  function onScroll() {
+    nav.classList.toggle("scrolled", window.scrollY > 20);
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + "%";
+    glowWords();
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  root.querySelectorAll('a[href^="#ce-"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var t = document.querySelector(a.getAttribute("href"));
+      if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 70, behavior: reduce ? "auto" : "smooth" }); }
+    });
+  });
+
+  /* ---------- Menu no celular ---------- */
+  var menuBtn = document.getElementById("ce-menu-btn"), menu = document.getElementById("ce-menu");
+  menuBtn.addEventListener("click", function () {
+    var open = nav.classList.toggle("open"); menuBtn.setAttribute("aria-expanded", open); menuBtn.textContent = open ? "Fechar" : "Menu";
+  });
+  menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); menuBtn.textContent = "Menu"; }); });
+
+  /* ---------- Painel do topo: anúncios chegando nas pessoas ---------- */
+  var cv = document.getElementById("ce-ads"), ctx = cv.getContext("2d"), W, H, dpr = Math.min(devicePixelRatio || 1, 2);
+  var people = [], ads = [], K = { ads: 0, reach: 0, conv: 0 }, src = { x: 0, y: 0 };
+  var kAds = document.getElementById("ce-k-ads"), kReach = document.getElementById("ce-k-reach"), kConv = document.getElementById("ce-k-conv");
+  var ACC = getComputedStyle(root).getPropertyValue("--amber").trim() || "#1E5EFF";
+  function sizeViz() {
+    var r = cv.getBoundingClientRect(); W = r.width; H = r.height;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    src = { x: Math.round(W * 0.14), y: Math.round(H * 0.5) };
+    people = [];
+    var cols = W < 420 ? 5 : 7, rows = H < 300 ? 4 : 5, x0 = W * 0.42, x1 = W - 24, y0 = 28, y1 = H - 28;
+    for (var r2 = 0; r2 < rows; r2++) for (var c = 0; c < cols; c++) {
+      people.push({ x: x0 + (x1 - x0) * (c / (cols - 1)) + (Math.random() - .5) * 10, y: y0 + (y1 - y0) * (r2 / (rows - 1)) + (Math.random() - .5) * 10, lit: 0, conv: false, ring: 0 });
+    }
+    ads = [];
+  }
+  function person(p) {
+    var col = p.conv ? "#1DB07A" : p.lit > 0 ? ACC : "#5A5A5A";
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.arc(p.x, p.y - 7, 5, 0, Math.PI * 2); ctx.fill();          /* cabeça */
+    ctx.beginPath(); ctx.arc(p.x, p.y + 9, 9, Math.PI, 0); ctx.fill();            /* ombros */
+    if (p.ring > 0) { ctx.beginPath(); ctx.arc(p.x, p.y, 10 + (1 - p.ring) * 18, 0, Math.PI * 2); ctx.strokeStyle = (p.conv ? "rgba(29,176,122," : "rgba(30,94,255,") + (p.ring * .7) + ")"; ctx.lineWidth = 1.5; ctx.stroke(); }
+    if (p.conv) { /* balão de conversa */
+      ctx.fillStyle = "#1DB07A"; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(p.x + 7, p.y - 22, 16, 12, 4) : ctx.rect(p.x + 7, p.y - 22, 16, 12); ctx.fill();
+      ctx.fillStyle = "#fff"; ctx.fillRect(p.x + 10, p.y - 17, 10, 1.5); ctx.fillRect(p.x + 10, p.y - 14, 7, 1.5);
+    }
+  }
+  function source() {
+    /* telefone com um anúncio dentro */
+    var x = src.x - 26, y = src.y - 46;
+    ctx.fillStyle = "#161616"; ctx.strokeStyle = "#555"; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x, y, 52, 92, 10) : ctx.rect(x, y, 52, 92); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "#3A3A3A"; ctx.fillRect(x + 10, y + 14, 32, 5); ctx.fillRect(x + 10, y + 24, 22, 4);
+    ctx.fillStyle = "#FFC800"; ctx.fillRect(x + 10, y + 34, 32, 26);
+    ctx.fillStyle = ACC; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x + 10, y + 66, 32, 10, 5) : ctx.rect(x + 10, y + 66, 32, 10); ctx.fill();
+    ctx.fillStyle = "#A8A8A8"; ctx.font = "500 11px " + getComputedStyle(root).fontFamily; ctx.textAlign = "center"; ctx.fillText("seu anúncio", src.x, src.y + 64);
+  }
+  function card(a) {
+    ctx.save(); ctx.translate(a.x, a.y); ctx.rotate(a.rot); ctx.globalAlpha = a.alpha;
+    ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(-13, -9, 26, 18, 4) : ctx.rect(-13, -9, 26, 18); ctx.fill();
+    ctx.fillStyle = "#FFC800"; ctx.fillRect(-9, -5, 9, 7); ctx.fillStyle = "#BDBDBD"; ctx.fillRect(3, -5, 7, 2); ctx.fillRect(3, -1, 6, 2);
+    ctx.fillStyle = ACC; ctx.fillRect(-9, 4, 18, 2.5);
+    ctx.restore();
+  }
+  function spawnAd() {
+    var t = people[Math.floor(Math.random() * people.length)];
+    ads.push({ t: t, p: 0, speed: 0.012 + Math.random() * 0.006, cx: (src.x + t.x) / 2 + (Math.random() - .5) * 60, cy: Math.max(24, Math.min(src.y, t.y) - 30 - Math.random() * 50), x: src.x, y: src.y, rot: 0, alpha: 1 });
+    K.ads++; kAds.textContent = fmt(K.ads);
+  }
+  var lastSpawn = 0, vizVisible = true;
+  function drawViz(t) {
+    ctx.clearRect(0, 0, W, H);
+    if (t - lastSpawn > 420) { spawnAd(); lastSpawn = t; }
+    source();
+    for (var i = ads.length - 1; i >= 0; i--) {
+      var a = ads[i]; a.p += a.speed; var u = a.p, e = u < 1 ? 1 - Math.pow(1 - u, 2) : 1;
+      var x = (1 - e) * (1 - e) * src.x + 2 * (1 - e) * e * a.cx + e * e * a.t.x, y = (1 - e) * (1 - e) * src.y + 2 * (1 - e) * e * a.cy + e * e * a.t.y;
+      a.rot = Math.atan2(y - a.y, x - a.x) * .35; a.x = x; a.y = y;
+      /* linha de trajeto */
+      ctx.strokeStyle = "rgba(255,255,255,.08)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(src.x, src.y); ctx.quadraticCurveTo(a.cx, a.cy, a.t.x, a.t.y); ctx.stroke();
+      if (a.p >= 1) {
+        if (a.t.lit <= 0) { K.reach++; kReach.textContent = fmt(K.reach); }
+        a.t.lit = 1; a.t.ring = 1;
+        if (!a.t.conv && Math.random() < 0.22) { a.t.conv = true; K.conv++; kConv.textContent = fmt(K.conv); }
+        ads.splice(i, 1); continue;
+      }
+      card(a);
+    }
+    people.forEach(function (p) { if (p.ring > 0) p.ring -= .03; if (p.lit > 0 && !p.conv) p.lit -= .0015; person(p); });
+  }
+  sizeViz(); window.addEventListener("resize", sizeViz);
+  if (reduce) {
+    people.forEach(function (p, i) { if (i % 3 === 0) p.lit = 1; if (i % 7 === 0) { p.lit = 1; p.conv = true; } });
+    K = { ads: 48, reach: 23, conv: 6 }; kAds.textContent = K.ads; kReach.textContent = K.reach; kConv.textContent = K.conv;
+    ctx.clearRect(0, 0, W, H); source(); people.forEach(person);
+  } else {
+    new IntersectionObserver(function (en) { vizVisible = en[0].isIntersecting; }).observe(cv);
+    (function loop(t) { if (vizVisible) drawViz(t); requestAnimationFrame(loop); })(0);
+  }
+
+  /* ---------- História: cenas trocam conforme a rolagem ---------- */
+  var scenes = root.querySelectorAll(".scene"), meter = document.getElementById("ce-meter").children;
+  function setScene(i) {
+    scenes.forEach(function (s, k) { s.classList.toggle("active", k === i); });
+    for (var m = 0; m < meter.length; m++) meter[m].classList.toggle("on", m <= i);
+  }
+  var stepIO = new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) setScene(+e.target.dataset.step); });
+  }, { rootMargin: "-45% 0px -45% 0px" });
+  root.querySelectorAll(".step").forEach(function (s) { stepIO.observe(s); });
+
+  /* No celular o quadro fixo some: cada etapa recebe a sua própria cena */
+  if (window.matchMedia("(max-width: 980px)").matches) {
+    var sceneIO = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) { e.target.querySelector(".scene").classList.add("active"); sceneIO.unobserve(e.target); } });
+    }, { threshold: 0.35 });
+    root.querySelectorAll(".step").forEach(function (st, i) {
+      var src = scenes[i]; if (!src) return;
+      var box = document.createElement("div");
+      box.className = "step-stage";
+      box.setAttribute("aria-hidden", "true");
+      var cl = src.cloneNode(true);
+      cl.classList.remove("active");
+      box.appendChild(cl);
+      st.insertBefore(box, st.firstChild);
+      if (reduce) cl.classList.add("active"); else sceneIO.observe(box);
+    });
+  }
+
+  /* ---------- Cards de resultado ---------- */
+  var cases = document.getElementById("ce-cases");
+  if (RESULTADOS.length) {
+    document.getElementById("ce-resultados").classList.remove("is-empty");
+    root.querySelectorAll('a[href="#ce-resultados"]').forEach(function (a) { a.style.display = ""; });
+  }
+  RESULTADOS.forEach(function (r, i) {
+    var max = Math.max(r.antes, r.depois);
+    var delta = r.tipo === "queda" ? (1 - r.depois / r.antes) * 100 : (r.depois / r.antes - 1) * 100;
+    var el = document.createElement("article");
+    el.className = "case reveal d" + i;
+    el.innerHTML =
+      (r.exemplo ? '<span class="case-tag">Exemplo, troque pelo real</span>' : "") +
+      '<div><h3>' + r.titulo + '</h3><p class="meta">' + r.meta + '</p></div>' +
+      '<div><div class="big ' + (r.tipo === "queda" ? "down" : "") + '"><span data-count="' + Math.round(delta) + '" data-prefix="' + (r.tipo === "queda" ? "&#8722;" : "+") + '" data-suffix="%">0</span></div>' +
+      '<p class="meta" style="margin-top:6px">' + r.metrica + '</p></div>' +
+      '<div class="bars">' +
+        '<div class="bar"><span>Antes</span><div class="track"><div class="fill" data-w="' + (r.antes / max * 100) + '"></div></div><b>' + r.prefixo + fmt(r.antes) + '</b></div>' +
+        '<div class="bar after"><span>Depois</span><div class="track"><div class="fill" data-w="' + (r.depois / max * 100) + '"></div></div><b>' + r.prefixo + fmt(r.depois) + '</b></div>' +
+      '</div>';
+    cases.appendChild(el);
+  });
+
+  /* ---------- Serviços ---------- */
+  var list = document.getElementById("ce-svc");
+  SERVICOS.forEach(function (s, i) {
+    var d = document.createElement("div");
+    d.className = "svc" + (i === 0 ? " open" : "");
+    d.innerHTML = '<h3 style="margin:0;font:inherit"><button aria-expanded="' + (i === 0) + '"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><span>' + s[0] + '</span><span class="plus" aria-hidden="true"></span></button></h3>' +
+      '<div class="panel"><div><p>' + s[1] + '</p><div class="tags">' + s[2].map(function (c) { return "<span>" + c + "</span>"; }).join("") + '</div></div></div>';
+    d.querySelector("button").addEventListener("click", function () {
+      var open = d.classList.toggle("open"); this.setAttribute("aria-expanded", open);
+    });
+    list.appendChild(d);
+  });
+
+  /* ---------- Perguntas frequentes ---------- */
+  var faqList = document.getElementById("ce-faq-list");
+  FAQ.forEach(function (f, i) {
+    var d = document.createElement("div");
+    d.className = "svc";
+    d.innerHTML = '<h3 style="margin:0;font:inherit"><button aria-expanded="false"><span class="n">' + String(i + 1).padStart(2, "0") + '</span><span>' + f[0] + '</span><span class="plus" aria-hidden="true"></span></button></h3>' +
+      '<div class="panel"><div><p>' + f[1] + '</p></div></div>';
+    d.querySelector("button").addEventListener("click", function () {
+      var open = d.classList.toggle("open"); this.setAttribute("aria-expanded", open);
+    });
+    faqList.appendChild(d);
+  });
+
+  /* ---------- Clique no WhatsApp registrado para o Google Tag Manager ---------- */
+  root.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+    a.addEventListener("click", function () {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "click_whatsapp", link_url: a.href, link_text: (a.textContent || "").trim().slice(0, 40) });
+    });
+  });
+
+  /* ---------- Portfólio e depoimentos ---------- */
+  if (PORTFOLIO.length) {
+    var fol = document.getElementById("ce-folio");
+    PORTFOLIO.forEach(function (it, i) {
+      var a = document.createElement("a"); a.className = "reveal d" + (i % 3); a.href = it.link || "#"; a.target = "_blank"; a.rel = "noopener";
+      a.innerHTML = '<div class="shot"><img src="' + it.imagem + '" alt="' + it.titulo + '" loading="lazy"></div><div class="info"><h3>' + it.titulo + '</h3><p>' + (it.descricao || "") + '</p></div>';
+      fol.appendChild(a);
+    });
+    document.getElementById("ce-trabalhos").classList.remove("is-empty");
+    root.querySelectorAll('a[href="#ce-trabalhos"]').forEach(function (a) { a.style.display = ""; });
+  }
+
+  /* ---------- Contadores e revelação ---------- */
+  function countUp(el) {
+    var end = +el.dataset.count, pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
+    if (reduce) { el.textContent = pre + fmt(end) + suf; return; }
+    var s0 = null, dur = 600;
+    (function step(t) {
+      if (!s0) s0 = t;
+      var p = Math.min((t - s0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + fmt(end * e) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target; el.classList.add("in");
+      el.querySelectorAll("[data-count]").forEach(countUp);
+      el.querySelectorAll(".fill").forEach(function (f, i) { setTimeout(function () { f.style.transform = "scaleX(" + (f.dataset.w / 100) + ")"; }, 150 + i * 150); });
+      io.unobserve(el);
+    });
+  }, { threshold: 0.2 });
+  root.querySelectorAll(".reveal, h2.split").forEach(function (el) { io.observe(el); });
+
+  /* ---------- Texto que acende ao rolar (Sobre) ---------- */
+  var glow = document.getElementById("ce-glow"), words = [];
+  (function () {
+    var html = "";
+    glow.childNodes.forEach(function (n) {
+      var k = n.nodeType === 1 ? " k" : "";
+      n.textContent.split(/\s+/).filter(Boolean).forEach(function (w) { html += '<span class="wd' + k + '">' + w + '</span> '; });
+    });
+    glow.innerHTML = html; words = glow.querySelectorAll(".wd");
+  })();
+  function glowWords() {
+    var r = glow.getBoundingClientRect(), vh = window.innerHeight;
+    var p = (vh * .85 - r.top) / (r.height + vh * .35); p = Math.max(0, Math.min(1, p));
+    var n = Math.round(p * words.length);
+    for (var i = 0; i < words.length; i++) words[i].classList.toggle("lit", i < n);
+  }
+
+  /* ---------- Brilho do CTA final ---------- */
+  var blob = document.getElementById("ce-blob"), fin = document.getElementById("ce-contato");
+  if (fine && !reduce) fin.addEventListener("mousemove", function (e) {
+    var r = fin.getBoundingClientRect();
+    blob.style.transform = "translate(" + (e.clientX - r.left - 350) + "px," + (e.clientY - r.top - 350) + "px)";
+  });
+
+  /* ---------- Rodapé: marca em retícula ---------- */
+  (function () {
+    var rootF = document.getElementById("ce-foot"), canvas = document.getElementById("ce-hwf"); if (!rootF || !canvas) return;
+    var c2 = canvas.getContext("2d"); if (!c2) return;
+    var OPT = { word: "marketing", bg: "#161616", ink: "#E9E4DA", warm: ACC, gap: 6, radius: 80, crop: 0.2, grain: 0.5, weight: 600, font: "'Bricolage Grotesque', 'Segoe UI', sans-serif" };
+    function hex(h) { var m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec((h || "").trim()); if (!m) return null; var x = m[1].length === 3 ? m[1].split("").map(function (c) { return c + c; }).join("") : m[1]; return [parseInt(x.slice(0, 2), 16), parseInt(x.slice(2, 4), 16), parseInt(x.slice(4, 6), 16)]; }
+    var ink = hex(OPT.ink) || [233, 228, 218], warm = hex(OPT.warm) || [30, 94, 255];
+    var w = 0, h = 0, dprF = 1, px = -1e5, py = -1e5, raf = 0, visible = true, awake = true, ring = { x: 0, y: 0, t: -1 }, dots = new Float32Array(0), count = 0, grainTile = null;
+    function rr(ctx2, x, y, ww, hh, r) { ctx2.beginPath(); ctx2.moveTo(x + r, y); ctx2.arcTo(x + ww, y, x + ww, y + hh, r); ctx2.arcTo(x + ww, y + hh, x, y + hh, r); ctx2.arcTo(x, y + hh, x, y, r); ctx2.arcTo(x, y, x + ww, y, r); ctx2.closePath(); }
+    function layout() {
+      var rc = canvas.getBoundingClientRect();
+      w = Math.max(1, Math.round(rc.width)); h = Math.max(1, Math.round(rc.height)); dprF = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(w * dprF); canvas.height = Math.round(h * dprF);
+      var mask = document.createElement("canvas"); mask.width = w; mask.height = h; var m = mask.getContext("2d", { willReadFrequently: true }); if (!m) return;
+      m.font = OPT.weight + " 100px " + OPT.font; var measured = m.measureText(OPT.word).width; var fit = measured > 0 ? (w * 1.02 / measured) * 100 : 0;
+      m.font = OPT.weight + " " + fit + "px " + OPT.font; var box = m.measureText(OPT.word); var cap = box.actualBoundingBoxAscent || fit * 0.72;
+      m.fillStyle = "#000"; m.textBaseline = "alphabetic"; m.fillText(OPT.word, (w - box.width) / 2, h + cap * (h < 220 ? 0.1 : OPT.crop));
+      var img = m.getImageData(0, 0, w, h).data, gap = Math.max(3, OPT.gap), cols = Math.ceil(w / gap), rows = Math.ceil(h / gap), tmp = [];
+      for (var gy = 0; gy < rows; gy++) for (var gx = 0; gx < cols; gx++) {
+        var sum = 0;
+        for (var sy = 0; sy < 3; sy++) for (var sx = 0; sx < 3; sx++) { var x = Math.min(w - 1, Math.floor(gx * gap + ((sx + .5) * gap) / 3)), y = Math.min(h - 1, Math.floor(gy * gap + ((sy + .5) * gap) / 3)); sum += img[(y * w + x) * 4 + 3]; }
+        var cov = sum / (9 * 255); if (cov < 0.06) continue;
+        var hx = gx * gap + gap / 2, hy = gy * gap + gap / 2; tmp.push(hx, hy, 0, 0, hx, hy, Math.sqrt(cov) * gap * 0.56);
+      }
+      dots = new Float32Array(tmp); count = tmp.length / 7;
+      grainTile = document.createElement("canvas"); grainTile.width = grainTile.height = 256; var g = grainTile.getContext("2d");
+      if (g) { var id = g.createImageData(256, 256); for (var i = 0; i < id.data.length; i += 4) { var v = Math.random() * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = Math.random() < .5 ? 0 : 255; } g.putImageData(id, 0, 0); }
+      awake = true;
+    }
+    function draw(now) {
+      c2.setTransform(dprF, 0, 0, dprF, 0, 0); c2.fillStyle = OPT.bg; c2.fillRect(0, 0, w, h);
+      var r = reduce ? 0 : OPT.radius, ringAge = ring.t < 0 ? 1e9 : now - ring.t, ringR = ringAge * 0.9, moving = false;
+      for (var i = 0; i < count; i++) {
+        var j = i * 7, x = dots[j], y = dots[j + 1], vx = dots[j + 2], vy = dots[j + 3], hx = dots[j + 4], hy = dots[j + 5];
+        if (!reduce) {
+          if (ringAge < 900) { var ddx = hx - ring.x, ddy = hy - ring.y, dd = Math.sqrt(ddx * ddx + ddy * ddy) + .001, band = 1 - Math.min(1, Math.abs(dd - ringR) / 26); if (band > 0) { var ff = band * 3.2 * (1 - ringAge / 900); vx += ddx / dd * ff; vy += ddy / dd * ff; } }
+          var dx = x - px, dy = y - py, d2 = dx * dx + dy * dy;
+          if (r > 0 && d2 < r * r) { var d = Math.sqrt(d2) + .001, f = (1 - d / r) * 2.6; vx += dx / d * f; vy += dy / d * f; }
+          vx = (vx + (hx - x) * .05) * .84; vy = (vy + (hy - y) * .05) * .84; x += vx; y += vy;
+          if (Math.abs(vx) + Math.abs(vy) > .02 || Math.abs(x - hx) + Math.abs(y - hy) > .05) moving = true; else { x = hx; y = hy; vx = 0; vy = 0; }
+          dots[j] = x; dots[j + 1] = y; dots[j + 2] = vx; dots[j + 3] = vy;
+        }
+        var k = Math.min(1, Math.hypot(x - hx, y - hy) / 28);
+        c2.fillStyle = k > .02 ? "rgb(" + Math.round(ink[0] + (warm[0] - ink[0]) * k) + "," + Math.round(ink[1] + (warm[1] - ink[1]) * k) + "," + Math.round(ink[2] + (warm[2] - ink[2]) * k) + ")" : OPT.ink;
+        c2.beginPath(); c2.arc(x, y, dots[j + 6], 0, 6.2832); c2.fill();
+      }
+      if (grainTile && OPT.grain > 0) { c2.globalAlpha = Math.min(1, OPT.grain) * .09; c2.globalCompositeOperation = "overlay"; var pat = c2.createPattern(grainTile, "repeat"); if (pat) { c2.fillStyle = pat; c2.fillRect(0, 0, w, h); } c2.globalAlpha = 1; c2.globalCompositeOperation = "source-over"; }
+      awake = moving || ringAge < 900 || px > -1e4;
+    }
+    function loop(now) { raf = 0; if (!visible) return; draw(now); if (awake) raf = requestAnimationFrame(loop); }
+    function wake() { awake = true; if (!raf && visible) raf = requestAnimationFrame(loop); }
+    function toLocal(e) { var b = canvas.getBoundingClientRect(); return [(e.clientX - b.left) * w / (b.width || w), (e.clientY - b.top) * h / (b.height || h)]; }
+    rootF.addEventListener("pointermove", function (e) { var p = toLocal(e); px = p[0]; py = p[1]; wake(); });
+    rootF.addEventListener("pointerleave", function () { px = -1e5; py = -1e5; wake(); });
+    rootF.addEventListener("pointerdown", function (e) { if (reduce) return; if (e.target.closest("a,button")) return; var p = toLocal(e); ring = { x: p[0], y: p[1], t: performance.now() }; wake(); });
+    layout(); draw(performance.now()); wake();
+    if (window.ResizeObserver) new ResizeObserver(function () { layout(); wake(); }).observe(rootF); else window.addEventListener("resize", function () { layout(); wake(); });
+    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) wake(); }).observe(rootF);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { layout(); wake(); });
+    document.getElementById("ce-up").addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+  })();
+
+  onScroll();
+})();
+</script>
 </body>
 </html>

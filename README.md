@@ -1,20 +1,24 @@
-# Site Carlos Eduardo
+# Site Carlos Eduardo (carloseduardoads.com.br)
 
-Site pessoal (HTML + CSS puro, sem build).
+Site migrado do Blogger para GitHub + Cloudflare Pages. HTML estático, sem build.
 
-- `index.html`: conteúdo do site
-- `style.css`: estilos
-- `assets/`: foto e ícones (antes ficavam hospedados no Blogger)
+- `index.html`: página principal (estilo e script embutidos, como era no Blogger). Listas editáveis
+  (resultados, portfólio, FAQ, serviços) ficam no script no fim do arquivo, em "EDITE AQUI".
+- `p/` e `2026/09/`: páginas e artigos que existiam no Blogger, nos **mesmos endereços**
+  (`/p/servicos.html`, `/p/sobre.html` e `/p/politica-de-privacidade.html` são citadas no cadastro da Google Ads API: não apagar).
+- `assets/`: foto, ícones, `pagina.css` (estilo das páginas internas) e `feedbacks/` (prints do WhatsApp, originais, sem edição).
+- `_redirects`: endereços antigos do Blogger → página principal. `_headers`: cache e `noindex` no link `.pages.dev`.
+- GTM: `GTM-KFT75R3C` (no `<head>` de todas as páginas).
 
-## Editar os feedbacks
+## Depoimentos (prints)
 
-Os prints originais do WhatsApp ficam em `assets/feedbacks/` (sem edição). Na seção `id="feedbacks"` do `index.html`, cada print é um `<a class="ce-fb-print">`.
-A lista aparece **duas vezes** (o segundo bloco, com `aria-hidden="true"`, faz o carrossel girar sem emenda):
-ao adicionar ou remover um print, mude nos dois blocos (no segundo, deixe o `alt` vazio).
+Seção `id="ce-depoimentos"` do `index.html`. Cada print é um `<a class="fb-print">`. A lista aparece **duas vezes**
+(o segundo bloco, com `aria-hidden="true"`, faz o carrossel girar sem emenda): ao adicionar ou remover um print,
+mude nos dois blocos (no segundo, deixe o `alt` vazio). Salve o print novo em `assets/feedbacks/`.
 
-## Hospedagem: Cloudflare Pages
+## Publicar
 
-O código fica no GitHub; o Cloudflare Pages publica sozinho a cada `git push` na branch `main`.
+`git push` na branch `main` → o Cloudflare Pages publica sozinho.
 
 | Campo | Valor |
 |---|---|
@@ -22,6 +26,5 @@ O código fica no GitHub; o Cloudflare Pages publica sozinho a cada `git push` n
 | Build command | (vazio) |
 | Build output directory | `/` |
 
-Domínio: carloseduardoads.com.br. Em Custom domains, adicionar `carloseduardoads.com.br` e `www.carloseduardoads.com.br`. O domínio precisa estar no Cloudflare
-(plano Free, trocar os DNS no registro.br pelos que o Cloudflare mostrar). Depois, remover o domínio
-personalizado do Blogger para ele parar de responder.
+Domínio: `www.carloseduardoads.com.br` (principal, é o canonical) e `carloseduardoads.com.br`, em Custom domains do projeto.
+DNS no Cloudflare (servidores `danica` e `ray`.ns.cloudflare.com, configurados no registro.br).
