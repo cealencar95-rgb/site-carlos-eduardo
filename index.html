@@ -370,6 +370,38 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
 #ce-site .wa-float:hover { background: #1FBF5B; }
 #ce-site .wa-float svg { width: 30px; height: 30px; }
 
+/* ---------- Formulário de qualificação (abre nos botões de WhatsApp) ---------- */
+#ce-site .lead-dlg { width: min(560px, calc(100% - 32px)); max-height: calc(100svh - 32px); margin: auto; padding: 0; border: 0; border-radius: 24px; background: var(--card); color: var(--ink); box-shadow: 0 24px 64px rgba(0,0,0,.35); overflow: auto; overscroll-behavior: contain; }
+#ce-site .lead-dlg::backdrop { background: rgba(22,22,22,.72); }
+#ce-site .lead-dlg[open] { animation: ce-fade var(--m300) var(--ease); }
+#ce-site .lead-form { padding: 32px; display: grid; gap: 20px; }
+#ce-site .lead-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+#ce-site .lead-top h2 { font-size: clamp(26px, 3vw, 32px); max-width: none; }
+#ce-site .lead-top p { color: var(--ink-2); font-size: 15px; margin-top: 8px; }
+#ce-site .lead-x { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border-light); background: transparent; color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+#ce-site .lead-x:hover { background: #F6F8FA; }
+#ce-site .fld { display: grid; gap: 8px; border: 0; }
+#ce-site .fld > label, #ce-site .fld > legend { font-weight: 500; font-size: 15px; padding: 0; }
+#ce-site .fld input[type=text], #ce-site .fld input[type=email], #ce-site .fld input[type=tel], #ce-site .fld select { width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; font-size: 16px; color: var(--ink); background: #fff; border: 1px solid #C9CED6; border-radius: 12px; transition: border-color var(--m150) var(--ease); }
+#ce-site .fld input:focus-visible, #ce-site .fld select:focus-visible { outline: 3px solid rgba(30,94,255,.25); outline-offset: 0; border-color: var(--amber); }
+#ce-site .fld select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink-2) 50%), linear-gradient(135deg, var(--ink-2) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 40px; }
+#ce-site .fld .hint { font-size: 13px; color: var(--ink-2); }
+#ce-site .opts { display: grid; gap: 8px; }
+#ce-site .opt { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 10px 14px; border: 1px solid #C9CED6; border-radius: 12px; cursor: pointer; font-size: 15px; transition: border-color var(--m150) var(--ease), background var(--m150) var(--ease); }
+#ce-site .opt:has(input:checked) { border-color: var(--amber); background: #F2F6FF; }
+#ce-site .opt:has(input:focus-visible) { outline: 3px solid rgba(30,94,255,.25); }
+#ce-site .opt input { width: 18px; height: 18px; accent-color: var(--amber); flex: none; }
+#ce-site .fld.bad input[type=text], #ce-site .fld.bad input[type=email], #ce-site .fld.bad input[type=tel], #ce-site .fld.bad select, #ce-site .fld.bad .opt { border-color: #C62828; }
+#ce-site .err { display: none; font-size: 13px; color: #C62828; }
+#ce-site .fld.bad .err { display: block; }
+#ce-site .lead-form .btn { width: 100%; min-height: 52px; }
+#ce-site .lead-note { font-size: 13px; color: var(--ink-2); text-align: center; }
+#ce-site .lead-note a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 620px) {
+  #ce-site .lead-dlg { width: 100%; max-width: 100%; max-height: 100svh; height: 100svh; border-radius: 0; }
+  #ce-site .lead-form { padding: 24px 20px 32px; }
+}
+
 /* Revelação por rolagem */
 #ce-site .reveal { opacity: 0; transform: translateY(8px); transition: opacity var(--m300) var(--ease), transform var(--m300) var(--ease); }
 #ce-site .reveal.in { opacity: 1; transform: none; }
@@ -716,10 +748,9 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
   <!-- DEPOIMENTOS: prints reais do WhatsApp, sem edição (arquivos em assets/feedbacks/) -->
   <section id="ce-depoimentos" class="quotes-sec light">
     <div class="wrap">
-      <h2 class="split">Quem já trabalhou comigo.</h2>
-      <p class="lead reveal" style="margin-top:24px">Prints reais de conversas com clientes no WhatsApp. Toque em um print para ver em tamanho original.</p>
+      <h2 class="split">Feedback de clientes parceiros.</h2>
     </div>
-    <div class="fb-marquee" aria-label="Prints de mensagens de clientes">
+    <div class="fb-marquee" aria-label="Feedback de clientes parceiros">
       <div class="fb-track">
         <div class="fb-group">
           <a class="fb-print" href="/assets/feedbacks/print-4.jpg" target="_blank" rel="noopener"><img src="/assets/feedbacks/print-4.jpg" alt="Print do WhatsApp: Resley Lopes conta que fechou um contrato de 5 mil euros com um cliente vindo do Google Ads" loading="lazy" decoding="async"></a>
@@ -821,6 +852,77 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
   <a aria-label="Falar no WhatsApp" class="wa-float ce-wa" href="https://wa.me/5521975104748?text=Ol%C3%A1%20Carlos%2C%20vim%20pelo%20seu%20site." rel="noopener" target="_blank">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
   </a>
+
+  <dialog class="lead-dlg" id="ce-lead" aria-labelledby="ce-lead-t">
+    <form class="lead-form" id="ce-lead-form" novalidate>
+      <div class="lead-top">
+        <div>
+          <h2 id="ce-lead-t">Antes de falar comigo</h2>
+          <p>Responda rapidinho para eu chegar na conversa já entendendo o seu negócio.</p>
+        </div>
+        <button type="button" class="lead-x" id="ce-lead-x" aria-label="Fechar formulário">&times;</button>
+      </div>
+
+      <div class="fld">
+        <label for="lf-nome">Seu nome</label>
+        <input id="lf-nome" name="nome" type="text" autocomplete="name" required>
+        <span class="err" id="lf-nome-e">Escreva o seu nome.</span>
+      </div>
+
+      <div class="fld">
+        <label for="lf-nicho">Nicho da empresa</label>
+        <input id="lf-nicho" name="nicho" type="text" autocomplete="organization-title" placeholder="Ex.: clínica de estética, loja de roupas" required>
+        <span class="err" id="lf-nicho-e">Conte qual é o segmento da empresa.</span>
+      </div>
+
+      <div class="fld">
+        <label for="lf-fat">Quanto a empresa fatura hoje, por mês?</label>
+        <select id="lf-fat" name="faturamento" required>
+          <option value="">Escolha uma faixa</option>
+          <option>Até R$ 10 mil</option>
+          <option>De R$ 10 mil a R$ 30 mil</option>
+          <option>De R$ 30 mil a R$ 50 mil</option>
+          <option>De R$ 50 mil a R$ 100 mil</option>
+          <option>Acima de R$ 100 mil</option>
+        </select>
+        <span class="err" id="lf-fat-e">Escolha a faixa de faturamento.</span>
+      </div>
+
+      <fieldset class="fld" id="lf-inv">
+        <legend>Já investiu em tráfego pago?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="investiu" value="Sim, invisto hoje" required> Sim, invisto hoje</label>
+          <label class="opt"><input type="radio" name="investiu" value="Já investi, mas parei"> Já investi, mas parei</label>
+          <label class="opt"><input type="radio" name="investiu" value="Nunca investi"> Nunca investi</label>
+        </div>
+        <span class="err">Escolha uma opção.</span>
+      </fieldset>
+
+      <fieldset class="fld" id="lf-reu">
+        <legend>Tem disponibilidade para uma reunião de pelo menos 20 minutos para eu entender melhor o seu negócio?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="reuniao" value="Sim, tenho disponibilidade" required> Sim, tenho disponibilidade</label>
+          <label class="opt"><input type="radio" name="reuniao" value="Agora não"> Agora não</label>
+        </div>
+        <span class="err">Escolha uma opção.</span>
+      </fieldset>
+
+      <div class="fld">
+        <label for="lf-email">E-mail</label>
+        <input id="lf-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@empresa.com.br" required>
+        <span class="err" id="lf-email-e">Confira o e-mail, parece estar incompleto.</span>
+      </div>
+
+      <div class="fld">
+        <label for="lf-cel">Celular com DDD</label>
+        <input id="lf-cel" name="celular" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="(21) 99999-9999" required>
+        <span class="err" id="lf-cel-e">Confira o número com DDD.</span>
+      </div>
+
+      <button type="submit" class="btn btn-amber"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Enviar e abrir o WhatsApp</button>
+      <p class="lead-note">Suas respostas vão direto para o meu WhatsApp, só para este atendimento. <a href="/p/politica-de-privacidade" target="_blank" rel="noopener">Política de privacidade</a></p>
+    </form>
+  </dialog>
 </div>
 
 <script>
@@ -1077,13 +1179,88 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
     faqList.appendChild(d);
   });
 
-  /* ---------- Clique no WhatsApp registrado para o Google Tag Manager ---------- */
-  root.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
-    a.addEventListener("click", function () {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: "click_whatsapp", link_url: a.href, link_text: (a.textContent || "").trim().slice(0, 40) });
+  /* ---------- Botões de WhatsApp: formulário de qualificação antes de abrir a conversa ----------
+     As respostas vão só na mensagem do WhatsApp. No dataLayer vão só as faixas (nada de nome, e-mail ou celular). */
+  (function () {
+    var WA = "5521975104748";
+    var dlg = document.getElementById("ce-lead"), form = document.getElementById("ce-lead-form");
+    if (!dlg || typeof dlg.showModal !== "function") return; /* navegador antigo: o link abre o WhatsApp direto */
+    var origem = { intro: "Olá Carlos, vim pelo seu site.", botao: "", href: "" }, opener = null;
+    var push = function (o) { window.dataLayer = window.dataLayer || []; window.dataLayer.push(o); };
+
+    root.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var t = ""; try { t = new URL(a.href).searchParams.get("text") || ""; } catch (err) {}
+        origem = { intro: t || "Olá Carlos, vim pelo seu site.", botao: (a.getAttribute("aria-label") || a.textContent || "").trim().slice(0, 40), href: a.href };
+        opener = a;
+        dlg.showModal();
+        document.getElementById("lf-nome").focus();
+        push({ event: "lead_form_open", link_text: origem.botao });
+      });
     });
-  });
+
+    function close() { dlg.close(); }
+    document.getElementById("ce-lead-x").addEventListener("click", close);
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
+    dlg.addEventListener("close", function () { if (opener) opener.focus(); });
+
+    /* máscara do celular: (21) 99999-9999 */
+    var cel = document.getElementById("lf-cel");
+    cel.addEventListener("input", function () {
+      var d = cel.value.replace(/\D/g, "").replace(/^55(?=\d{10,11}$)/, "").slice(0, 11), v = d;
+      if (d.length > 2) v = "(" + d.slice(0, 2) + ") " + d.slice(2);
+      if (d.length > 6) v = "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4);
+      cel.value = v;
+    });
+
+    var checks = {
+      nome: function () { return form.nome.value.trim().length >= 2; },
+      nicho: function () { return form.nicho.value.trim().length >= 2; },
+      faturamento: function () { return !!form.faturamento.value; },
+      investiu: function () { return !!form.querySelector('input[name="investiu"]:checked'); },
+      reuniao: function () { return !!form.querySelector('input[name="reuniao"]:checked'); },
+      email: function () { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.value.trim()); },
+      celular: function () { var n = form.celular.value.replace(/\D/g, ""); return n.length === 10 || n.length === 11; }
+    };
+    function box(name) { var el = form.elements[name]; el = el.length && !el.tagName ? el[0] : el; return el.closest(".fld"); }
+    function mark(name, ok) {
+      var b = box(name); b.classList.toggle("bad", !ok);
+      b.querySelectorAll("input, select").forEach(function (i) { if (ok) i.removeAttribute("aria-invalid"); else i.setAttribute("aria-invalid", "true"); });
+      return ok;
+    }
+    /* erro aparece ao sair do campo e some assim que a resposta fica certa */
+    Object.keys(checks).forEach(function (name) {
+      var b = box(name);
+      b.addEventListener("focusout", function (e) { if (!b.contains(e.relatedTarget) && (e.target.value || b.classList.contains("bad"))) mark(name, checks[name]()); });
+      b.addEventListener("input", function () { if (b.classList.contains("bad") && checks[name]()) mark(name, true); });
+      b.addEventListener("change", function () { if (b.classList.contains("bad") && checks[name]()) mark(name, true); });
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var first = null;
+      Object.keys(checks).forEach(function (name) { if (!mark(name, checks[name]()) && !first) first = name; });
+      if (first) { var f = box(first).querySelector("input, select"); f.focus(); return; }
+      var v = function (n) { return form.elements[n].value.trim(); };
+      var investiu = form.querySelector('input[name="investiu"]:checked').value, reuniao = form.querySelector('input[name="reuniao"]:checked').value;
+      var msg = origem.intro + "\n\n" +
+        "*Nome:* " + v("nome") + "\n" +
+        "*Nicho da empresa:* " + v("nicho") + "\n" +
+        "*Faturamento mensal:* " + v("faturamento") + "\n" +
+        "*Já investiu em tráfego pago:* " + investiu + "\n" +
+        "*Reunião de 20 min:* " + reuniao + "\n" +
+        "*E-mail:* " + v("email") + "\n" +
+        "*Celular:* " + v("celular");
+      var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+      push({ event: "generate_lead", lead_faturamento: v("faturamento"), lead_ja_investiu: investiu, lead_reuniao: reuniao, link_text: origem.botao });
+      push({ event: "click_whatsapp", link_url: origem.href, link_text: origem.botao });
+      var w = window.open(url, "_blank");
+      if (w) w.opener = null; else window.location.href = url;
+      form.reset(); form.querySelectorAll(".bad").forEach(function (b) { b.classList.remove("bad"); });
+      close();
+    });
+  })();
 
   /* ---------- Portfólio e depoimentos ---------- */
   if (PORTFOLIO.length) {
