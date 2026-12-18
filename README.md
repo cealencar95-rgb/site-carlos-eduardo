@@ -22,6 +22,6 @@ O código fica no GitHub; o Cloudflare Pages publica sozinho a cada `git push` n
 | Build command | (vazio) |
 | Build output directory | `/` |
 
-Domínio: em Custom domains, adicionar o domínio raiz e o `www`. O domínio precisa estar no Cloudflare
+Domínio: carloseduardoads.com.br. Em Custom domains, adicionar `carloseduardoads.com.br` e `www.carloseduardoads.com.br`. O domínio precisa estar no Cloudflare
 (plano Free, trocar os DNS no registro.br pelos que o Cloudflare mostrar). Depois, remover o domínio
 personalizado do Blogger para ele parar de responder.
