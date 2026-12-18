@@ -8,9 +8,9 @@ Site pessoal (HTML + CSS puro, sem build).
 
 ## Editar os feedbacks
 
-Na seção `id="feedbacks"` do `index.html`, cada depoimento é um `<figure class="ce-fb-card">`.
+Os prints originais do WhatsApp ficam em `assets/feedbacks/` (sem edição). Na seção `id="feedbacks"` do `index.html`, cada print é um `<a class="ce-fb-print">`.
 A lista aparece **duas vezes** (o segundo bloco, com `aria-hidden="true"`, faz o carrossel girar sem emenda):
-ao adicionar ou remover um card, mude nos dois blocos.
+ao adicionar ou remover um print, mude nos dois blocos (no segundo, deixe o `alt` vazio).
 
 ## Hospedagem: Cloudflare Pages
 
