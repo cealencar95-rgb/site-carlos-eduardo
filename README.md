@@ -5,7 +5,7 @@ Site migrado do Blogger para GitHub + Cloudflare Pages. HTML estático, sem buil
 - `index.html`: página principal (estilo e script embutidos, como era no Blogger). Listas editáveis
   (resultados, portfólio, FAQ, serviços) ficam no script no fim do arquivo, em "EDITE AQUI".
 - `p/` e `2026/09/`: páginas e artigos que existiam no Blogger, nos **mesmos endereços**
-  (`/p/servicos.html`, `/p/sobre.html` e `/p/politica-de-privacidade.html` são citadas no cadastro da Google Ads API: não apagar).
+  (`/p/servicos`, `/p/sobre` e `/p/politica-de-privacidade`; os endereços antigos com `.html` redirecionam sozinhos; são citadas no cadastro da Google Ads API: não apagar).
 - `assets/`: foto, ícones, `pagina.css` (estilo das páginas internas) e `feedbacks/` (prints do WhatsApp, originais, sem edição).
 - `_redirects`: endereços antigos do Blogger → página principal. `_headers`: cache e `noindex` no link `.pages.dev`.
 - GTM: `GTM-KFT75R3C` (no `<head>` de todas as páginas).
