@@ -919,8 +919,10 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
         <span class="err" id="lf-cel-e">Confira o número com DDD.</span>
       </div>
 
+      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="lf-hp">Não preencha</label><input id="lf-hp" name="site_url_2" type="text" tabindex="-1" autocomplete="off"></div>
+
       <button type="submit" class="btn btn-amber"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Enviar e abrir o WhatsApp</button>
-      <p class="lead-note">Suas respostas vão direto para o meu WhatsApp, só para este atendimento. <a href="/p/politica-de-privacidade" target="_blank" rel="noopener">Política de privacidade</a></p>
+      <p class="lead-note">Suas respostas ficam guardadas só para eu retornar o seu contato. <a href="/p/politica-de-privacidade" target="_blank" rel="noopener">Política de privacidade</a></p>
     </form>
   </dialog>
 </div>
@@ -1183,6 +1185,26 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
      As respostas vão só na mensagem do WhatsApp. No dataLayer vão só as faixas (nada de nome, e-mail ou celular). */
   (function () {
     var WA = "5521975104748";
+    var LEADS_URL = "https://script.google.com/macros/s/AKfycbzt0O6XgR-Ne2gpy9lQ0jJF2dqd1WgBS9RYqNm8gMWuBrDOjMepmR9iiuaoWlizryNYIg/exec"; /* App da Web do Apps Script da planilha "Leads do site" (ver integracoes/planilha-leads.gs) */
+
+    /* guarda UTMs e IDs de clique da primeira página da visita, para saber de onde veio o lead */
+    var TRK = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"], trk = {};
+    try {
+      var qs = new URLSearchParams(location.search), salvo = JSON.parse(sessionStorage.getItem("ce_trk") || "null");
+      if (TRK.some(function (k) { return qs.get(k); })) { TRK.forEach(function (k) { trk[k] = qs.get(k) || ""; }); sessionStorage.setItem("ce_trk", JSON.stringify(trk)); }
+      else if (salvo) trk = salvo;
+      else if (document.referrer && document.referrer.indexOf(location.host) < 0) { try { trk.utm_source = new URL(document.referrer).hostname; trk.utm_medium = "referral"; } catch (err) {} }
+    } catch (err) {}
+
+    /* envia o lead para a planilha sem segurar a abertura do WhatsApp */
+    function salvarLead(dados) {
+      if (!/^https:\/\/script\.google\.com\//.test(LEADS_URL)) return;
+      var body = JSON.stringify(dados);
+      try {
+        fetch(LEADS_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: body })
+          .catch(function () { if (navigator.sendBeacon) navigator.sendBeacon(LEADS_URL, new Blob([body], { type: "text/plain;charset=utf-8" })); });
+      } catch (err) { if (navigator.sendBeacon) navigator.sendBeacon(LEADS_URL, new Blob([body], { type: "text/plain;charset=utf-8" })); }
+    }
     var dlg = document.getElementById("ce-lead"), form = document.getElementById("ce-lead-form");
     if (!dlg || typeof dlg.showModal !== "function") return; /* navegador antigo: o link abre o WhatsApp direto */
     var origem = { intro: "Olá Carlos, vim pelo seu site.", botao: "", href: "" }, opener = null;
@@ -1253,6 +1275,10 @@ body { margin: 0; padding: 0; background: #F1F1F1; }
         "*E-mail:* " + v("email") + "\n" +
         "*Celular:* " + v("celular");
       var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+      var dados = { nome: v("nome"), nicho: v("nicho"), faturamento: v("faturamento"), investiu: investiu, reuniao: reuniao, email: v("email"), celular: v("celular"),
+        botao: origem.botao, pagina: location.pathname, site_url_2: form.site_url_2.value };
+      TRK.forEach(function (k) { dados[k] = trk[k] || ""; });
+      salvarLead(dados);
       push({ event: "generate_lead", lead_faturamento: v("faturamento"), lead_ja_investiu: investiu, lead_reuniao: reuniao, link_text: origem.botao });
       push({ event: "click_whatsapp", link_url: origem.href, link_text: origem.botao });
       var w = window.open(url, "_blank");
